@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#718DA3">
+  <meta name="description" content="Un espace clair et accessible pour réviser les questions de l'examen civique.">
+  <title>Civique Révision</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#accueil" id="brandHome" aria-label="Civique Révision, accueil"><span class="brand-mark">CR</span><span>Civique <b>Révision</b></span></a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-link active" data-view="home">Accueil</button>
+      <button class="nav-link" data-view="history">Historique</button>
+      <button class="nav-link" data-view="mistakes">À revoir</button>
+    </nav>
+    <button class="icon-button" id="settingsBtn" aria-label="Paramètres" title="Paramètres">⚙</button>
+  </header>
+
+  <main class="shell">
+    <section id="view-home" class="view">
+      <div class="welcome-row">
+        <div><p class="eyebrow">VOTRE ESPACE DE RÉVISION</p><h1>Apprendre, comprendre,<br><em>progresser.</em></h1><p class="lead">Choisissez votre examen et avancez à votre rythme.</p></div>
+        <div class="welcome-note"><span class="note-rule"></span><p>Un entraînement clair, sans pression inutile.</p></div>
+      </div>
+      <section class="bank-section">
+        <div class="section-heading"><div><p class="eyebrow">ÉTAPE 1</p><h2>Choisir une banque</h2></div><span class="muted" id="totalQuestionCount">657 questions</span></div>
+        <div class="bank-grid" id="bankGrid">
+          <button class="bank-card selected" data-bank="cr"><span class="bank-code">CR</span><span class="bank-name">Carte de résident</span><span class="bank-count">209 questions</span></button>
+          <button class="bank-card" data-bank="csp"><span class="bank-code">CSP</span><span class="bank-name">Carte de séjour pluriannuelle</span><span class="bank-count">190 questions</span></button>
+          <button class="bank-card" data-bank="nat"><span class="bank-code">NAT</span><span class="bank-name">Nationalité française</span><span class="bank-count">258 questions</span></button>
+        </div>
+      </section>
+      <section class="workspace-grid">
+        <article class="panel practice-panel">
+          <div class="section-heading"><div><p class="eyebrow">ÉTAPE 2</p><h2>Votre entraînement</h2></div><span class="small-icon">✳</span></div>
+          <label for="themeSelect">Thème</label><select id="themeSelect"><option value="">Tous les thèmes</option></select>
+          <label for="questionCount">Nombre de questions</label><select id="questionCount"><option value="10">10 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="all">Toutes les questions disponibles</option></select>
+          <div class="button-row"><button class="button primary" id="startPractice">Commencer</button><button class="button outline" id="startUnseen">Questions jamais vues</button></div>
+          <div class="divider"></div>
+          <div class="section-heading exam-heading"><div><p class="eyebrow">MISE EN SITUATION</p><h3>Simulation d’examen</h3></div><span class="exam-duration">45 min</span></div>
+          <p class="muted compact">40 questions · navigation libre · correction à la fin.</p>
+          <button class="button dark full-width" id="startExam">Lancer la simulation <span aria-hidden="true">→</span></button>
+        </article>
+        <aside class="panel progress-panel">
+          <p class="eyebrow">VOTRE PROGRESSION</p><h2>Un pas après l’autre.</h2>
+          <div class="progress-summary"><div><strong id="statSeen">0</strong><span>questions vues</span></div><div><strong id="statAccuracy">—</strong><span>réussite</span></div></div>
+          <div class="progress-track"><span id="progressFill"></span></div>
+          <p class="muted compact" id="progressCaption">Commencez une séance pour suivre votre progression.</p>
+          <div class="divider"></div>
+          <div class="mini-stat"><span>Questions à revoir</span><strong id="statMistakes">0</strong></div>
+          <div class="mini-stat"><span>Séances terminées</span><strong id="statSessions">0</strong></div>
+          <button class="text-button" data-view="history">Consulter mes résultats <span>→</span></button>
+        </aside>
+      </section>
+      <section class="theme-overview"><div class="section-heading"><div><p class="eyebrow">DANS CETTE BANQUE</p><h2>Les cinq thèmes</h2></div></div><div id="themeOverview" class="theme-list"></div></section>
+      <footer class="page-footer"><span>Civique Révision</span><span>Vos données restent dans ce navigateur.</span></footer>
+    </section>
+
+    <section id="view-quiz" class="view hidden">
+      <div class="quiz-topline"><button class="back-link" id="quitSession">← Quitter la séance</button><div class="quiz-top-meta"><span class="pill" id="quizMode">Entraînement</span><span class="timer hidden" id="timer">45:00</span></div></div>
+      <div class="quiz-layout">
+        <article class="panel question-panel">
+          <div class="question-heading"><div><p class="eyebrow" id="questionBankLabel">CARTE DE RÉSIDENT</p><div class="question-meta"><span id="questionTheme">Thème</span><span class="meta-dot">·</span><span id="questionCounter">Question 1 sur 10</span></div></div><span class="question-id" id="questionId">Q001</span></div>
+          <div class="progress-track question-progress"><span id="questionProgress"></span></div>
+          <h2 class="question-text" id="questionText"></h2>
+          <p class="answer-instruction" id="answerInstruction">Sélectionnez une réponse, puis validez votre choix.</p>
+          <div id="answerList" class="answer-list"></div>
+          <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+          <div class="question-actions"><button class="button outline" id="prevQuestion">Précédente</button><div class="question-actions-right"><button class="button primary" id="submitAnswer">Valider ma réponse</button><button class="button dark hidden" id="nextQuestion">Question suivante →</button></div></div>
+        </article>
+        <aside class="panel navigator-panel" id="navigatorPanel">
+          <div class="section-heading"><div><p class="eyebrow">VOTRE PARCOURS</p><h3>Questions</h3></div><span class="muted" id="answeredCount">0 / 10</span></div>
+          <div class="navigator-legend"><span><i class="legend-current"></i>En cours</span><span><i class="legend-done"></i>Répondue</span><span><i class="legend-empty"></i>À faire</span></div>
+          <div class="question-grid" id="questionGrid"></div>
+          <div class="divider"></div>
+          <p class="muted compact" id="navigatorHint">Vous pouvez revenir sur une question avant de terminer.</p>
+          <button class="button dark full-width" id="finishExam">Terminer l’examen</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-result" class="view hidden">
+      <div class="result-header"><p class="eyebrow">SÉANCE TERMINÉE</p><h1 id="resultTitle">Votre résultat</h1><p class="lead" id="resultSubtitle"></p></div>
+      <article class="panel result-panel"><div class="result-score-wrap"><div class="result-score" id="resultScore">0/0</div><div><p class="eyebrow">VOTRE SCORE</p><p id="resultPercent" class="result-percent">0 % de réussite</p></div></div><div class="result-stats"><div><strong id="resultCorrect">0</strong><span>Bonnes réponses</span></div><div><strong id="resultWrong">0</strong><span>Incorrectes</span></div><div><strong id="resultBlank">0</strong><span>Sans réponse</span></div></div><div class="result-actions"><button class="button primary" id="reviewThisSession">Revoir la correction</button><button class="button outline" id="returnHome">Retour à l’accueil</button></div></article>
+      <article class="panel correction-panel"><div class="section-heading"><div><p class="eyebrow">POUR PROGRESSER</p><h2>Correction de la séance</h2></div><span class="muted" id="correctionCount"></span></div><div id="correctionList"></div></article>
+    </section>
+
+    <section id="view-history" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">SUIVI PERSONNEL</p><h1>Vos résultats</h1><p class="lead">Retrouvez vos séances passées et leur correction exacte.</p></div>
+      <div class="history-layout"><div class="panel history-list-panel"><div class="section-heading"><h2>Historique des séances</h2><span class="muted" id="historyCount">0 séance</span></div><div id="historyList"></div></div><div class="panel history-detail-panel" id="historyDetail"><div class="empty-state"><span class="empty-symbol">↗</span><h3>Choisissez une séance</h3><p>La correction détaillée apparaîtra ici, avec les questions et les réponses telles qu’elles étaient pendant cette séance.</p></div></div></div>
+      <div class="data-tools"><div><h3>Vos données</h3><p class="muted compact">L’historique et la progression sont enregistrés sur cet appareil.</p></div><div class="button-row"><button class="button outline" id="exportData">Exporter une sauvegarde</button><button class="button outline" id="importData">Importer</button><input id="importFile" type="file" accept="application/json" class="hidden"></div></div>
+    </section>
+
+    <section id="view-mistakes" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">RÉVISION CIBLÉE</p><h1>À revoir</h1><p class="lead">Les questions auxquelles vous avez répondu incorrectement.</p></div>
+      <div class="panel"><div class="section-heading"><h2>Votre carnet de révision</h2><span class="muted" id="mistakeCount">0 question</span></div><div id="mistakeList"></div><button class="button primary" id="startMistakeReview">Réviser ces questions</button></div>
+    </section>
+
+    <section id="view-settings" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">PRÉFÉRENCES</p><h1>Paramètres</h1></div>
+      <article class="panel settings-panel"><h2>Gestion des données</h2><p class="muted">Votre progression est stockée localement dans ce navigateur. Exportez régulièrement une sauvegarde pour la transférer sur un autre appareil.</p><div class="button-row"><button class="button outline" id="settingsExport">Exporter mes données</button><button class="button danger-outline" id="resetData">Réinitialiser mes données</button></div><p class="fine-print">La réinitialisation supprime l’historique, les statistiques et le carnet de révision de ce navigateur. Cette action est irréversible sans sauvegarde.</p></article>
+    </section>
+  </main>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

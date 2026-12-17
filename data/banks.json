@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cr",
+    "name": "Carte de résident",
+    "short": "CR",
+    "description": "Banque de questions pour la carte de résident."
+  },
+  {
+    "id": "csp",
+    "name": "Carte de séjour pluriannuelle",
+    "short": "CSP",
+    "description": "Banque de questions pour la carte de séjour pluriannuelle."
+  },
+  {
+    "id": "nat",
+    "name": "Nationalité française",
+    "short": "NAT",
+    "description": "Banque de questions pour la demande de naturalisation."
+  }
+]

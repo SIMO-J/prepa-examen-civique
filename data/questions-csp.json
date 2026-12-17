@@ -1,0 +1,4578 @@
+{
+  "bank": {
+    "id": "csp",
+    "name": "Carte de séjour pluriannuelle",
+    "short": "CSP",
+    "description": "Banque de questions pour la carte de séjour pluriannuelle."
+  },
+  "questionCount": 190,
+  "themes": {
+    "Principes et valeurs de la République": 37,
+    "Système institutionnel et politique": 46,
+    "Droits et devoirs": 30,
+    "Histoire, géographie et culture": 47,
+    "Vivre dans la société française": 30
+  },
+  "questions": [
+    {
+      "id": "q210",
+      "theme": "Principes et valeurs de la République",
+      "question": "À quoi correspond la date du 14 juillet ?",
+      "options": [
+        {
+          "text": "La fête nationale",
+          "correct": true
+        },
+        {
+          "text": "La fin de la Première Guerre mondiale",
+          "correct": false
+        },
+        {
+          "text": "L'abolition de l'esclavage",
+          "correct": false
+        },
+        {
+          "text": "La libération de Paris",
+          "correct": false
+        }
+      ],
+      "explanation": "Le 14 juillet est la fête nationale depuis 1880. Elle rappelle la prise de la Bastille (1789) et la Fête de la Fédération (1790)."
+    },
+    {
+      "id": "q211",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel est l'un des symboles de la République française ?",
+      "options": [
+        {
+          "text": "Marianne",
+          "correct": true
+        },
+        {
+          "text": "Le coq gaulois",
+          "correct": false
+        },
+        {
+          "text": "La fleur de lys",
+          "correct": false
+        },
+        {
+          "text": "L'aigle impérial",
+          "correct": false
+        }
+      ],
+      "explanation": "Marianne est un symbole officiel de la République. Le coq est très utilisé mais n'est pas officiel."
+    },
+    {
+      "id": "q212",
+      "theme": "Principes et valeurs de la République",
+      "question": "Le principe d'égalité signifie que :",
+      "options": [
+        {
+          "text": "La loi est la même pour tous, sans discrimination",
+          "correct": true
+        },
+        {
+          "text": "Chacun reçoit le même salaire quel que soit son travail",
+          "correct": false
+        },
+        {
+          "text": "Chacun choisit les lois qui s'appliquent à lui",
+          "correct": false
+        },
+        {
+          "text": "Les mêmes personnes exercent tous les pouvoirs",
+          "correct": false
+        }
+      ],
+      "explanation": "L'égalité signifie l'égalité devant la loi : mêmes droits et mêmes devoirs pour tous."
+    },
+    {
+      "id": "q213",
+      "theme": "Principes et valeurs de la République",
+      "question": "\"Liberté, égalité, fraternité\", c'est :",
+      "options": [
+        {
+          "text": "La devise de la République française",
+          "correct": true
+        },
+        {
+          "text": "L'hymne national de la France",
+          "correct": false
+        },
+        {
+          "text": "Le nom d'un parti politique",
+          "correct": false
+        },
+        {
+          "text": "La première phrase de la Marseillaise",
+          "correct": false
+        }
+      ],
+      "explanation": "« Liberté, Égalité, Fraternité » est la devise de la République, inscrite dans la Constitution de 1958."
+    },
+    {
+      "id": "q214",
+      "theme": "Principes et valeurs de la République",
+      "question": "A-t-on le droit d'insulter publiquement quelqu'un parce qu'il est différent (handicap, apparence physique, sexe…) ?",
+      "options": [
+        {
+          "text": "Non, c'est interdit et puni par la loi",
+          "correct": true
+        },
+        {
+          "text": "Oui, si l'on est en colère",
+          "correct": false
+        },
+        {
+          "text": "Oui, la liberté d'expression l'autorise",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais seulement sur internet",
+          "correct": false
+        }
+      ],
+      "explanation": "Les insultes visant une personne à cause de son handicap, de son apparence ou de son sexe sont punies. La liberté d'expression a des limites."
+    },
+    {
+      "id": "q215",
+      "theme": "Principes et valeurs de la République",
+      "question": "Certains métiers peuvent-ils être réservés aux hommes ?",
+      "options": [
+        {
+          "text": "Non, ce serait une discrimination interdite",
+          "correct": true
+        },
+        {
+          "text": "Oui, les métiers physiques",
+          "correct": false
+        },
+        {
+          "text": "Oui, si l'employeur le décide",
+          "correct": false
+        },
+        {
+          "text": "Oui, dans les métiers techniques",
+          "correct": false
+        }
+      ],
+      "explanation": "Le sexe fait partie des critères de discrimination interdits par la loi, notamment pour l'accès à l'emploi."
+    },
+    {
+      "id": "q216",
+      "theme": "Principes et valeurs de la République",
+      "question": "De quand date la Constitution de la Ve République ?",
+      "options": [
+        {
+          "text": "1958",
+          "correct": true
+        },
+        {
+          "text": "1946",
+          "correct": false
+        },
+        {
+          "text": "1848",
+          "correct": false
+        },
+        {
+          "text": "1962",
+          "correct": false
+        }
+      ],
+      "explanation": "La Constitution de la Ve République date du 4 octobre 1958."
+    },
+    {
+      "id": "q217",
+      "theme": "Principes et valeurs de la République",
+      "question": "Le régime de la France est :",
+      "options": [
+        {
+          "text": "Une République",
+          "correct": true
+        },
+        {
+          "text": "Une monarchie",
+          "correct": false
+        },
+        {
+          "text": "Un empire",
+          "correct": false
+        },
+        {
+          "text": "Une dictature",
+          "correct": false
+        }
+      ],
+      "explanation": "L'article 1er de la Constitution précise que la France est une République indivisible, laïque, démocratique et sociale."
+    },
+    {
+      "id": "q218",
+      "theme": "Principes et valeurs de la République",
+      "question": "Lequel de ces symboles représente officiellement la République française ?",
+      "options": [
+        {
+          "text": "Le drapeau tricolore",
+          "correct": true
+        },
+        {
+          "text": "Le coq gaulois",
+          "correct": false
+        },
+        {
+          "text": "La tour Eiffel",
+          "correct": false
+        },
+        {
+          "text": "Le béret",
+          "correct": false
+        }
+      ],
+      "explanation": "Le drapeau bleu, blanc, rouge est un symbole officiel. Le coq, la tour Eiffel et le béret ne le sont pas."
+    },
+    {
+      "id": "q219",
+      "theme": "Principes et valeurs de la République",
+      "question": "Où peut-on voir la devise de la République ?",
+      "options": [
+        {
+          "text": "Sur les bâtiments publics (mairies, écoles, tribunaux)",
+          "correct": true
+        },
+        {
+          "text": "Uniquement dans les lieux de culte",
+          "correct": false
+        },
+        {
+          "text": "Sur les panneaux routiers",
+          "correct": false
+        },
+        {
+          "text": "Sur les emballages alimentaires",
+          "correct": false
+        }
+      ],
+      "explanation": "La devise figure sur les bâtiments publics, les documents officiels, certaines pièces de monnaie et certains timbres."
+    },
+    {
+      "id": "q220",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quels sont des symboles officiels de la République française ?",
+      "options": [
+        {
+          "text": "Le drapeau et la Marseillaise",
+          "correct": true
+        },
+        {
+          "text": "Le coq et la baguette",
+          "correct": false
+        },
+        {
+          "text": "La tour Eiffel et le béret",
+          "correct": false
+        },
+        {
+          "text": "Le muguet et la fleur de lys",
+          "correct": false
+        }
+      ],
+      "explanation": "Le drapeau tricolore, la Marseillaise, Marianne et la devise sont des symboles officiels."
+    },
+    {
+      "id": "q221",
+      "theme": "Principes et valeurs de la République",
+      "question": "Qu'est-ce que l'égalité ?",
+      "options": [
+        {
+          "text": "Les mêmes droits et devoirs devant la loi",
+          "correct": true
+        },
+        {
+          "text": "Le même revenu pour tous",
+          "correct": false
+        },
+        {
+          "text": "Le droit de refuser une règle",
+          "correct": false
+        },
+        {
+          "text": "L'obligation de penser pareil",
+          "correct": false
+        }
+      ],
+      "explanation": "L'égalité est un principe de la Constitution : la loi est la même pour tous."
+    },
+    {
+      "id": "q222",
+      "theme": "Principes et valeurs de la République",
+      "question": "Que signifie la liberté ?",
+      "options": [
+        {
+          "text": "Pouvoir agir tant qu'on ne nuit pas à autrui",
+          "correct": true
+        },
+        {
+          "text": "Faire tout ce que l'on veut sans limite",
+          "correct": false
+        },
+        {
+          "text": "Obéir à toutes les décisions de sa famille",
+          "correct": false
+        },
+        {
+          "text": "Ne pas respecter les règles communes",
+          "correct": false
+        }
+      ],
+      "explanation": "La liberté s'arrête là où commence celle des autres (article 4 de la Déclaration de 1789)."
+    },
+    {
+      "id": "q223",
+      "theme": "Principes et valeurs de la République",
+      "question": "Que signifie le mot « fraternité » dans la devise française ?",
+      "options": [
+        {
+          "text": "La solidarité entre les citoyens",
+          "correct": true
+        },
+        {
+          "text": "L'entraide dans une même famille",
+          "correct": false
+        },
+        {
+          "text": "L'obligation d'avoir les mêmes idées",
+          "correct": false
+        },
+        {
+          "text": "Le droit de choisir ses dirigeants",
+          "correct": false
+        }
+      ],
+      "explanation": "La fraternité désigne la solidarité entre les citoyens, qui permet de vivre ensemble."
+    },
+    {
+      "id": "q224",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel animal est un symbole de la France ?",
+      "options": [
+        {
+          "text": "Le coq",
+          "correct": true
+        },
+        {
+          "text": "Le lion",
+          "correct": false
+        },
+        {
+          "text": "L'ours",
+          "correct": false
+        },
+        {
+          "text": "L'aigle",
+          "correct": false
+        }
+      ],
+      "explanation": "Le coq est très utilisé (sport, institutions, diplomatie économique) mais ce n'est pas un symbole officiel de la République."
+    },
+    {
+      "id": "q225",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel est l'un des rôles des associations ?",
+      "options": [
+        {
+          "text": "Défendre des idées ou aider d'autres personnes",
+          "correct": true
+        },
+        {
+          "text": "Voter les lois à la place du Parlement",
+          "correct": false
+        },
+        {
+          "text": "Faire respecter la loi sur le territoire",
+          "correct": false
+        },
+        {
+          "text": "Délivrer les documents d'identité",
+          "correct": false
+        }
+      ],
+      "explanation": "Les associations permettent de défendre des idées, d'aider les autres et de participer à la vie collective."
+    },
+    {
+      "id": "q226",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel est le nom de l'hymne national ?",
+      "options": [
+        {
+          "text": "La Marseillaise",
+          "correct": true
+        },
+        {
+          "text": "L'Ode à la joie",
+          "correct": false
+        },
+        {
+          "text": "Le Chant des partisans",
+          "correct": false
+        },
+        {
+          "text": "L'Internationale",
+          "correct": false
+        }
+      ],
+      "explanation": "La Marseillaise, composée en 1792, est l'hymne national officiel depuis 1879. L'Ode à la joie est l'hymne européen."
+    },
+    {
+      "id": "q227",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel symbole de la République française est tricolore ?",
+      "options": [
+        {
+          "text": "Le drapeau",
+          "correct": true
+        },
+        {
+          "text": "Marianne",
+          "correct": false
+        },
+        {
+          "text": "La devise",
+          "correct": false
+        },
+        {
+          "text": "Le bonnet phrygien",
+          "correct": false
+        }
+      ],
+      "explanation": "Le drapeau français est composé de trois bandes verticales : bleu, blanc et rouge."
+    },
+    {
+      "id": "q228",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle est la date de la fête nationale française ?",
+      "options": [
+        {
+          "text": "Le 14 juillet",
+          "correct": true
+        },
+        {
+          "text": "Le 11 novembre",
+          "correct": false
+        },
+        {
+          "text": "Le 8 mai",
+          "correct": false
+        },
+        {
+          "text": "Le 1er mai",
+          "correct": false
+        }
+      ],
+      "explanation": "La fête nationale est célébrée le 14 juillet depuis 1880."
+    },
+    {
+      "id": "q229",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle est la devise de la République française ?",
+      "options": [
+        {
+          "text": "Liberté, Égalité, Fraternité",
+          "correct": true
+        },
+        {
+          "text": "Travail, Famille, Patrie",
+          "correct": false
+        },
+        {
+          "text": "Unie dans la diversité",
+          "correct": false
+        },
+        {
+          "text": "Honneur et Patrie",
+          "correct": false
+        }
+      ],
+      "explanation": "La devise est « Liberté, Égalité, Fraternité ». « Unie dans la diversité » est la devise de l'Union européenne."
+    },
+    {
+      "id": "q230",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle est la langue officielle de la République française ?",
+      "options": [
+        {
+          "text": "Le français",
+          "correct": true
+        },
+        {
+          "text": "Le latin",
+          "correct": false
+        },
+        {
+          "text": "Le français et l'anglais",
+          "correct": false
+        },
+        {
+          "text": "Le français et le breton",
+          "correct": false
+        }
+      ],
+      "explanation": "L'article 2 de la Constitution dispose que la langue de la République est le français."
+    },
+    {
+      "id": "q231",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle est la place de la langue française dans la République ?",
+      "options": [
+        {
+          "text": "C'est la langue de la République, inscrite dans la Constitution",
+          "correct": true
+        },
+        {
+          "text": "C'est une langue régionale parmi d'autres",
+          "correct": false
+        },
+        {
+          "text": "Elle partage son statut officiel avec l'anglais",
+          "correct": false
+        },
+        {
+          "text": "Elle n'est pas mentionnée dans la Constitution",
+          "correct": false
+        }
+      ],
+      "explanation": "Le français est la seule langue officielle de la République ; les langues régionales font partie du patrimoine."
+    },
+    {
+      "id": "q232",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle liberté permet à chacun d'exprimer ses idées ?",
+      "options": [
+        {
+          "text": "La liberté d'expression",
+          "correct": true
+        },
+        {
+          "text": "La liberté de circulation",
+          "correct": false
+        },
+        {
+          "text": "La liberté d'entreprendre",
+          "correct": false
+        },
+        {
+          "text": "Le droit de grève",
+          "correct": false
+        }
+      ],
+      "explanation": "La liberté d'expression permet à chacun de parler, d'écrire et de publier librement dans les limites de la loi."
+    },
+    {
+      "id": "q233",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelle proposition est correcte ? La liberté d'expression :",
+      "options": [
+        {
+          "text": "Elle permet de s'exprimer dans les limites fixées par la loi",
+          "correct": true
+        },
+        {
+          "text": "Elle autorise tous les propos, même haineux",
+          "correct": false
+        },
+        {
+          "text": "Elle est réservée aux citoyens français",
+          "correct": false
+        },
+        {
+          "text": "Elle interdit de critiquer le Gouvernement",
+          "correct": false
+        }
+      ],
+      "explanation": "Les insultes, l'incitation à la haine ou la négation de la Shoah sont punies. Critiquer le Gouvernement est permis."
+    },
+    {
+      "id": "q234",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quelles sont les couleurs du drapeau français ?",
+      "options": [
+        {
+          "text": "Bleu, blanc, rouge",
+          "correct": true
+        },
+        {
+          "text": "Bleu, jaune, rouge",
+          "correct": false
+        },
+        {
+          "text": "Vert, blanc, rouge",
+          "correct": false
+        },
+        {
+          "text": "Bleu, blanc, noir",
+          "correct": false
+        }
+      ],
+      "explanation": "Le drapeau français est composé de trois bandes verticales : bleu, blanc et rouge."
+    },
+    {
+      "id": "q235",
+      "theme": "Principes et valeurs de la République",
+      "question": "Qu'est-ce que la Marseillaise ?",
+      "options": [
+        {
+          "text": "L'hymne national de la France",
+          "correct": true
+        },
+        {
+          "text": "Le chant officiel de la ville de Marseille",
+          "correct": false
+        },
+        {
+          "text": "La devise de la République",
+          "correct": false
+        },
+        {
+          "text": "Une chanson de la Libération",
+          "correct": false
+        }
+      ],
+      "explanation": "La Marseillaise est l'hymne national, composé en 1792 et officiel depuis 1879."
+    },
+    {
+      "id": "q236",
+      "theme": "Principes et valeurs de la République",
+      "question": "Qu'est-ce qui est traditionnellement organisé sur les Champs-Élysées le 14 juillet pour célébrer la fête nationale ?",
+      "options": [
+        {
+          "text": "Un défilé militaire",
+          "correct": true
+        },
+        {
+          "text": "Un défilé de mode",
+          "correct": false
+        },
+        {
+          "text": "Un marché populaire",
+          "correct": false
+        },
+        {
+          "text": "Un concours de cuisine",
+          "correct": false
+        }
+      ],
+      "explanation": "Le défilé militaire du 14 juillet a lieu sur les Champs-Élysées, en présence du président de la République."
+    },
+    {
+      "id": "q237",
+      "theme": "Principes et valeurs de la République",
+      "question": "Qui est Marianne ?",
+      "options": [
+        {
+          "text": "Le symbole de la République française",
+          "correct": true
+        },
+        {
+          "text": "Une reine de France",
+          "correct": false
+        },
+        {
+          "text": "Une héroïne de la guerre de Cent Ans",
+          "correct": false
+        },
+        {
+          "text": "La première femme députée",
+          "correct": false
+        }
+      ],
+      "explanation": "Marianne apparaît pendant la Révolution pour représenter la République."
+    },
+    {
+      "id": "q238",
+      "theme": "Principes et valeurs de la République",
+      "question": "Une personne peut-elle changer librement de religion ?",
+      "options": [
+        {
+          "text": "Oui, la liberté de conscience le garantit",
+          "correct": true
+        },
+        {
+          "text": "Non, la religion est fixée à la naissance",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais seulement avec l'accord de sa famille",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais une seule fois dans sa vie",
+          "correct": false
+        }
+      ],
+      "explanation": "En France, chacun est libre d'avoir ou non une religion, d'en changer ou de ne plus en avoir."
+    },
+    {
+      "id": "q239",
+      "theme": "Principes et valeurs de la République",
+      "question": "\"La France est une République indivisible, ..., démocratique et sociale\". Complétez cette phrase extraite de l'article 1er de la Constitution :",
+      "options": [
+        {
+          "text": "laïque",
+          "correct": true
+        },
+        {
+          "text": "républicaine",
+          "correct": false
+        },
+        {
+          "text": "religieuse",
+          "correct": false
+        },
+        {
+          "text": "fédérale",
+          "correct": false
+        }
+      ],
+      "explanation": "L'article 1er : « La France est une République indivisible, laïque, démocratique et sociale. »"
+    },
+    {
+      "id": "q240",
+      "theme": "Principes et valeurs de la République",
+      "question": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+      "options": [
+        {
+          "text": "1905",
+          "correct": true
+        },
+        {
+          "text": "1789",
+          "correct": false
+        },
+        {
+          "text": "1882",
+          "correct": false
+        },
+        {
+          "text": "1946",
+          "correct": false
+        }
+      ],
+      "explanation": "La loi de 1905 sépare les Églises et l'État : l'État est indépendant des religions et ne finance aucun culte."
+    },
+    {
+      "id": "q241",
+      "theme": "Principes et valeurs de la République",
+      "question": "Que permet le principe de laïcité ?",
+      "options": [
+        {
+          "text": "À chacun de croire ou de ne pas croire, librement",
+          "correct": true
+        },
+        {
+          "text": "D'imposer une religion d'État",
+          "correct": false
+        },
+        {
+          "text": "D'interdire toutes les religions",
+          "correct": false
+        },
+        {
+          "text": "De ne pas respecter la loi pour des raisons religieuses",
+          "correct": false
+        }
+      ],
+      "explanation": "La laïcité garantit la liberté de conscience : croire, ne pas croire ou changer de religion, dans le respect de la loi."
+    },
+    {
+      "id": "q242",
+      "theme": "Principes et valeurs de la République",
+      "question": "Quel droit est garanti par la laïcité ?",
+      "options": [
+        {
+          "text": "La liberté de croire ou de ne pas croire",
+          "correct": true
+        },
+        {
+          "text": "Le droit d'imposer sa religion aux autres",
+          "correct": false
+        },
+        {
+          "text": "Le droit de ne pas respecter la loi",
+          "correct": false
+        },
+        {
+          "text": "Un jour férié pour chaque religion",
+          "correct": false
+        }
+      ],
+      "explanation": "La laïcité garantit la liberté de conscience : croire, ne pas croire ou changer de religion."
+    },
+    {
+      "id": "q243",
+      "theme": "Principes et valeurs de la République",
+      "question": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+      "options": [
+        {
+          "text": "Pour garantir l'égalité des élèves et leur liberté de conscience",
+          "correct": true
+        },
+        {
+          "text": "Pour interdire toute religion aux élèves",
+          "correct": false
+        },
+        {
+          "text": "Pour imposer une religion d'État",
+          "correct": false
+        },
+        {
+          "text": "Pour séparer les élèves selon leurs croyances",
+          "correct": false
+        }
+      ],
+      "explanation": "La laïcité à l'école permet à chaque élève de penser librement et d'être traité de la même façon."
+    },
+    {
+      "id": "q244",
+      "theme": "Principes et valeurs de la République",
+      "question": "Qu'est-ce que la laïcité ?",
+      "options": [
+        {
+          "text": "La séparation de l'État et des religions, avec la liberté de conscience pour tous",
+          "correct": true
+        },
+        {
+          "text": "L'interdiction de pratiquer une religion",
+          "correct": false
+        },
+        {
+          "text": "La religion officielle de l'État",
+          "correct": false
+        },
+        {
+          "text": "Le droit de refuser les lois",
+          "correct": false
+        }
+      ],
+      "explanation": "La laïcité n'est pas une opinion mais un principe constitutionnel (article 1er de la Constitution de 1958)."
+    },
+    {
+      "id": "q245",
+      "theme": "Principes et valeurs de la République",
+      "question": "Un enfant peut-il refuser d'aller à l'école pour une raison religieuse ?",
+      "options": [
+        {
+          "text": "Non, l'école est obligatoire de 3 à 16 ans pour tous les enfants",
+          "correct": true
+        },
+        {
+          "text": "Oui, si les parents sont d'accord",
+          "correct": false
+        },
+        {
+          "text": "Oui, pour certains cours du programme",
+          "correct": false
+        },
+        {
+          "text": "Oui, un jour par semaine",
+          "correct": false
+        }
+      ],
+      "explanation": "Aucun motif religieux ne permet de refuser une règle de l'école ou un cours du programme."
+    },
+    {
+      "id": "q246",
+      "theme": "Principes et valeurs de la République",
+      "question": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+      "options": [
+        {
+          "text": "Oui, c'est un droit : on peut croire, ne pas croire ou changer de religion",
+          "correct": true
+        },
+        {
+          "text": "Non, tout le monde doit avoir une religion",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais seulement après 18 ans",
+          "correct": false
+        },
+        {
+          "text": "Non, la religion catholique est obligatoire",
+          "correct": false
+        }
+      ],
+      "explanation": "Ne pas avoir de religion, ou choisir de ne plus en avoir, est un droit garanti par la liberté de conscience."
+    },
+    {
+      "id": "q247",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui nomme le Premier ministre ?",
+      "options": [
+        {
+          "text": "Le président de la République",
+          "correct": true
+        },
+        {
+          "text": "Le Parlement",
+          "correct": false
+        },
+        {
+          "text": "Les citoyens par un vote",
+          "correct": false
+        },
+        {
+          "text": "Le Sénat",
+          "correct": false
+        }
+      ],
+      "explanation": "Le président de la République nomme le Premier ministre, qui réside à l'hôtel de Matignon."
+    },
+    {
+      "id": "q248",
+      "theme": "Système institutionnel et politique",
+      "question": "Le Parlement est composé :",
+      "options": [
+        {
+          "text": "De l'Assemblée nationale et du Sénat",
+          "correct": true
+        },
+        {
+          "text": "Du président de la République et du Premier ministre",
+          "correct": false
+        },
+        {
+          "text": "Du Conseil constitutionnel et du Conseil d'État",
+          "correct": false
+        },
+        {
+          "text": "Des maires et des préfets",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Parlement exerce le pouvoir législatif avec deux chambres : l'Assemblée nationale (577 députés) et le Sénat (348 sénateurs)."
+    },
+    {
+      "id": "q249",
+      "theme": "Système institutionnel et politique",
+      "question": "Qu'est-ce que le pouvoir exécutif ? Le pouvoir :",
+      "options": [
+        {
+          "text": "D'appliquer et de faire respecter les lois",
+          "correct": true
+        },
+        {
+          "text": "De voter les lois",
+          "correct": false
+        },
+        {
+          "text": "De juger les infractions",
+          "correct": false
+        },
+        {
+          "text": "De contrôler la Constitution",
+          "correct": false
+        }
+      ],
+      "explanation": "Le pouvoir exécutif (président et Gouvernement) applique les lois."
+    },
+    {
+      "id": "q250",
+      "theme": "Système institutionnel et politique",
+      "question": "Les dirigeants sont élus par les citoyens dans :",
+      "options": [
+        {
+          "text": "Une démocratie",
+          "correct": true
+        },
+        {
+          "text": "Une dictature",
+          "correct": false
+        },
+        {
+          "text": "Une monarchie absolue",
+          "correct": false
+        },
+        {
+          "text": "Un régime à parti unique",
+          "correct": false
+        }
+      ],
+      "explanation": "En démocratie, le pouvoir appartient au peuple, qui choisit ses représentants par le vote."
+    },
+    {
+      "id": "q251",
+      "theme": "Système institutionnel et politique",
+      "question": "A-t-on le droit de ne pas respecter une loi ?",
+      "options": [
+        {
+          "text": "Non, la loi s'impose à tous",
+          "correct": true
+        },
+        {
+          "text": "Oui, si la loi est injuste",
+          "correct": false
+        },
+        {
+          "text": "Oui, si on est élu",
+          "correct": false
+        },
+        {
+          "text": "Oui, pour les étrangers",
+          "correct": false
+        }
+      ],
+      "explanation": "L'État de droit signifie que la loi est la même pour tous."
+    },
+    {
+      "id": "q252",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui doit respecter la loi ?",
+      "options": [
+        {
+          "text": "Tout le monde, y compris l'État",
+          "correct": true
+        },
+        {
+          "text": "Seulement les citoyens",
+          "correct": false
+        },
+        {
+          "text": "Seulement les étrangers",
+          "correct": false
+        },
+        {
+          "text": "Seulement les jeunes",
+          "correct": false
+        }
+      ],
+      "explanation": "La loi s'impose à tous, y compris aux autorités."
+    },
+    {
+      "id": "q253",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel est le rôle de l'autorité judiciaire ?",
+      "options": [
+        {
+          "text": "Appliquer la loi, juger et rendre la justice",
+          "correct": true
+        },
+        {
+          "text": "Voter les lois",
+          "correct": false
+        },
+        {
+          "text": "Diriger l'administration",
+          "correct": false
+        },
+        {
+          "text": "Élire le président",
+          "correct": false
+        }
+      ],
+      "explanation": "L'autorité judiciaire est exercée par les juges et les magistrats."
+    },
+    {
+      "id": "q254",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel pouvoir détient un juge ? Le pouvoir :",
+      "options": [
+        {
+          "text": "Judiciaire",
+          "correct": true
+        },
+        {
+          "text": "Exécutif",
+          "correct": false
+        },
+        {
+          "text": "Législatif",
+          "correct": false
+        },
+        {
+          "text": "Religieux",
+          "correct": false
+        }
+      ],
+      "explanation": "Les juges exercent le pouvoir judiciaire."
+    },
+    {
+      "id": "q255",
+      "theme": "Système institutionnel et politique",
+      "question": "L'autorité judiciaire est exercée par :",
+      "options": [
+        {
+          "text": "Les juges et les magistrats",
+          "correct": true
+        },
+        {
+          "text": "Les ministres",
+          "correct": false
+        },
+        {
+          "text": "Les députés",
+          "correct": false
+        },
+        {
+          "text": "Les maires",
+          "correct": false
+        }
+      ],
+      "explanation": "Les magistrats sont recrutés par concours et rendent la justice."
+    },
+    {
+      "id": "q256",
+      "theme": "Système institutionnel et politique",
+      "question": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+      "options": [
+        {
+          "text": "Il peut être sanctionné comme tout citoyen",
+          "correct": true
+        },
+        {
+          "text": "Il est protégé par son poste",
+          "correct": false
+        },
+        {
+          "text": "Il est jugé par le président",
+          "correct": false
+        },
+        {
+          "text": "Il n'est pas poursuivi",
+          "correct": false
+        }
+      ],
+      "explanation": "Selon la fiche, un ministre qui ne respecte pas la loi est sanctionné comme tout citoyen."
+    },
+    {
+      "id": "q257",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui est élu lors des élections législatives ?",
+      "options": [
+        {
+          "text": "Les députés",
+          "correct": true
+        },
+        {
+          "text": "Les sénateurs",
+          "correct": false
+        },
+        {
+          "text": "Le président de la République",
+          "correct": false
+        },
+        {
+          "text": "Les conseillers régionaux",
+          "correct": false
+        }
+      ],
+      "explanation": "Les élections législatives élisent les députés de l'Assemblée nationale, en principe tous les cinq ans."
+    },
+    {
+      "id": "q258",
+      "theme": "Système institutionnel et politique",
+      "question": "Combien de députés composent l'Assemblée nationale ?",
+      "options": [
+        {
+          "text": "577",
+          "correct": true
+        },
+        {
+          "text": "348",
+          "correct": false
+        },
+        {
+          "text": "720",
+          "correct": false
+        },
+        {
+          "text": "535",
+          "correct": false
+        }
+      ],
+      "explanation": "L'Assemblée nationale compte 577 députés. Le Sénat compte 348 sénateurs et le Parlement européen 720 députés."
+    },
+    {
+      "id": "q259",
+      "theme": "Système institutionnel et politique",
+      "question": "Quand sont élus les sénateurs ?",
+      "options": [
+        {
+          "text": "Par moitié, tous les trois ans",
+          "correct": true
+        },
+        {
+          "text": "Tous les cinq ans, comme les députés",
+          "correct": false
+        },
+        {
+          "text": "Tous les ans, par tiers",
+          "correct": false
+        },
+        {
+          "text": "Le même jour que l'élection présidentielle",
+          "correct": false
+        }
+      ],
+      "explanation": "Les sénateurs ont un mandat de six ans ; le Sénat est renouvelé par moitié tous les trois ans (les sénateurs ne sont donc pas tous élus en même temps)."
+    },
+    {
+      "id": "q260",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui est élu lors des élections municipales ?",
+      "options": [
+        {
+          "text": "Les conseillers municipaux",
+          "correct": true
+        },
+        {
+          "text": "Le préfet",
+          "correct": false
+        },
+        {
+          "text": "Les conseillers départementaux",
+          "correct": false
+        },
+        {
+          "text": "Les députés",
+          "correct": false
+        }
+      ],
+      "explanation": "Aux élections municipales, les citoyens élisent le conseil municipal, qui élit ensuite le maire."
+    },
+    {
+      "id": "q261",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui est élu lors des élections présidentielles ?",
+      "options": [
+        {
+          "text": "Le président de la République",
+          "correct": true
+        },
+        {
+          "text": "Le Premier ministre",
+          "correct": false
+        },
+        {
+          "text": "Les députés",
+          "correct": false
+        },
+        {
+          "text": "Les sénateurs",
+          "correct": false
+        }
+      ],
+      "explanation": "Le président est élu au suffrage universel direct. Le Premier ministre est nommé par le président."
+    },
+    {
+      "id": "q262",
+      "theme": "Système institutionnel et politique",
+      "question": "À partir de quel âge a-t-on le droit de voter ?",
+      "options": [
+        {
+          "text": "18 ans",
+          "correct": true
+        },
+        {
+          "text": "16 ans",
+          "correct": false
+        },
+        {
+          "text": "21 ans",
+          "correct": false
+        },
+        {
+          "text": "25 ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Il faut être majeur (18 ans), de nationalité française, avoir ses droits civiques et être inscrit sur les listes électorales."
+    },
+    {
+      "id": "q263",
+      "theme": "Système institutionnel et politique",
+      "question": "Pour combien de temps est élu le président de la République française ?",
+      "options": [
+        {
+          "text": "Cinq ans",
+          "correct": true
+        },
+        {
+          "text": "Quatre ans",
+          "correct": false
+        },
+        {
+          "text": "Six ans",
+          "correct": false
+        },
+        {
+          "text": "Sept ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Depuis le quinquennat, le président est élu pour cinq ans. Le mandat était de sept ans avant."
+    },
+    {
+      "id": "q264",
+      "theme": "Système institutionnel et politique",
+      "question": "Pour combien de temps sont élus les députés ?",
+      "options": [
+        {
+          "text": "Cinq ans",
+          "correct": true
+        },
+        {
+          "text": "Trois ans",
+          "correct": false
+        },
+        {
+          "text": "Quatre ans",
+          "correct": false
+        },
+        {
+          "text": "Six ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Les députés sont élus pour cinq ans, sauf dissolution de l'Assemblée nationale."
+    },
+    {
+      "id": "q265",
+      "theme": "Système institutionnel et politique",
+      "question": "Pour combien de temps sont élus les sénateurs ?",
+      "options": [
+        {
+          "text": "Six ans",
+          "correct": true
+        },
+        {
+          "text": "Cinq ans",
+          "correct": false
+        },
+        {
+          "text": "Quatre ans",
+          "correct": false
+        },
+        {
+          "text": "Neuf ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Les sénateurs sont élus pour six ans au suffrage indirect."
+    },
+    {
+      "id": "q266",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui possède le pouvoir exécutif ?",
+      "options": [
+        {
+          "text": "Le président de la République et le Gouvernement",
+          "correct": true
+        },
+        {
+          "text": "Le Parlement",
+          "correct": false
+        },
+        {
+          "text": "Les juges",
+          "correct": false
+        },
+        {
+          "text": "Le Conseil constitutionnel",
+          "correct": false
+        }
+      ],
+      "explanation": "Le pouvoir exécutif applique et fait respecter les lois."
+    },
+    {
+      "id": "q267",
+      "theme": "Système institutionnel et politique",
+      "question": "Quelle condition est nécessaire pour voter aux élections ?",
+      "options": [
+        {
+          "text": "Être inscrit sur les listes électorales",
+          "correct": true
+        },
+        {
+          "text": "Avoir un emploi",
+          "correct": false
+        },
+        {
+          "text": "Payer l'impôt sur le revenu",
+          "correct": false
+        },
+        {
+          "text": "Être propriétaire de son logement",
+          "correct": false
+        }
+      ],
+      "explanation": "Il faut aussi être français, majeur et avoir ses droits civiques."
+    },
+    {
+      "id": "q268",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui peut voter aux élections en France ?",
+      "options": [
+        {
+          "text": "Les citoyens français majeurs inscrits sur les listes électorales",
+          "correct": true
+        },
+        {
+          "text": "Toute personne vivant en France",
+          "correct": false
+        },
+        {
+          "text": "Les Français dès l'âge de 16 ans",
+          "correct": false
+        },
+        {
+          "text": "Seulement les personnes qui paient l'impôt",
+          "correct": false
+        }
+      ],
+      "explanation": "Le suffrage universel concerne les citoyens français majeurs qui ont leurs droits civiques et sont inscrits."
+    },
+    {
+      "id": "q269",
+      "theme": "Système institutionnel et politique",
+      "question": "Que signifie « suffrage universel » ?",
+      "options": [
+        {
+          "text": "Tous les citoyens majeurs peuvent voter, sans distinction de sexe, d'origine ou de religion",
+          "correct": true
+        },
+        {
+          "text": "Seuls les hommes peuvent voter",
+          "correct": false
+        },
+        {
+          "text": "Seules les personnes qui paient l'impôt peuvent voter",
+          "correct": false
+        },
+        {
+          "text": "Le vote est obligatoire pour tous",
+          "correct": false
+        }
+      ],
+      "explanation": "Le suffrage universel ouvre le vote à tous les citoyens français majeurs inscrits. En France, le vote n'est pas obligatoire : c'est un droit."
+    },
+    {
+      "id": "q270",
+      "theme": "Système institutionnel et politique",
+      "question": "Concernant les partis politiques, quelle proposition est correcte ?",
+      "options": [
+        {
+          "text": "Ils proposent des programmes et présentent des candidats",
+          "correct": true
+        },
+        {
+          "text": "Un seul parti peut présenter des candidats",
+          "correct": false
+        },
+        {
+          "text": "Ils sont dirigés par le préfet",
+          "correct": false
+        },
+        {
+          "text": "Ils ne peuvent pas participer aux élections",
+          "correct": false
+        }
+      ],
+      "explanation": "La pluralité des partis est un principe de la démocratie française (article 4 de la Constitution)."
+    },
+    {
+      "id": "q271",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel est le rôle des députés ?",
+      "options": [
+        {
+          "text": "Voter les lois et représenter les citoyens",
+          "correct": true
+        },
+        {
+          "text": "Appliquer les lois dans les communes",
+          "correct": false
+        },
+        {
+          "text": "Juger les infractions",
+          "correct": false
+        },
+        {
+          "text": "Diriger les services de l'État",
+          "correct": false
+        }
+      ],
+      "explanation": "Les députés siègent à l'Assemblée nationale et votent la loi."
+    },
+    {
+      "id": "q272",
+      "theme": "Système institutionnel et politique",
+      "question": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+      "options": [
+        {
+          "text": "Législatif, exécutif et judiciaire",
+          "correct": true
+        },
+        {
+          "text": "Politique, médiatique et économique",
+          "correct": false
+        },
+        {
+          "text": "Local, régional et national",
+          "correct": false
+        },
+        {
+          "text": "Exécutif, financier et militaire",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Parlement vote la loi, le Gouvernement l'applique et les juges contrôlent son application."
+    },
+    {
+      "id": "q273",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui possède le pouvoir législatif ?",
+      "options": [
+        {
+          "text": "Le Parlement",
+          "correct": true
+        },
+        {
+          "text": "Le Gouvernement",
+          "correct": false
+        },
+        {
+          "text": "Les tribunaux",
+          "correct": false
+        },
+        {
+          "text": "Les préfets",
+          "correct": false
+        }
+      ],
+      "explanation": "Le pouvoir législatif est exercé par l'Assemblée nationale et le Sénat."
+    },
+    {
+      "id": "q274",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui sanctionne l'auteur d'un vol ?",
+      "options": [
+        {
+          "text": "Les juges, qui font partie de l'autorité judiciaire",
+          "correct": true
+        },
+        {
+          "text": "Le maire de la commune",
+          "correct": false
+        },
+        {
+          "text": "Le Parlement",
+          "correct": false
+        },
+        {
+          "text": "Le Premier ministre",
+          "correct": false
+        }
+      ],
+      "explanation": "L'autorité judiciaire juge et sanctionne les infractions de manière indépendante."
+    },
+    {
+      "id": "q275",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui élit les députés ?",
+      "options": [
+        {
+          "text": "Les citoyens, au suffrage universel direct",
+          "correct": true
+        },
+        {
+          "text": "Les sénateurs",
+          "correct": false
+        },
+        {
+          "text": "Le président de la République",
+          "correct": false
+        },
+        {
+          "text": "Les maires",
+          "correct": false
+        }
+      ],
+      "explanation": "Les députés sont élus directement par les citoyens. Les sénateurs, eux, sont élus au suffrage indirect par les grands électeurs."
+    },
+    {
+      "id": "q276",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui vote les lois ?",
+      "options": [
+        {
+          "text": "Le Parlement",
+          "correct": true
+        },
+        {
+          "text": "Le président de la République seul",
+          "correct": false
+        },
+        {
+          "text": "Le Conseil constitutionnel",
+          "correct": false
+        },
+        {
+          "text": "Les maires",
+          "correct": false
+        }
+      ],
+      "explanation": "Les lois sont votées par l'Assemblée nationale et le Sénat."
+    },
+    {
+      "id": "q277",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui réside au palais de l'Élysée ?",
+      "options": [
+        {
+          "text": "Le président de la République",
+          "correct": true
+        },
+        {
+          "text": "Le Premier ministre",
+          "correct": false
+        },
+        {
+          "text": "Le président du Sénat",
+          "correct": false
+        },
+        {
+          "text": "Le maire de Paris",
+          "correct": false
+        }
+      ],
+      "explanation": "Le président réside à l'Élysée, le Premier ministre à Matignon."
+    },
+    {
+      "id": "q278",
+      "theme": "Système institutionnel et politique",
+      "question": "Combien y a-t-il de départements en France ?",
+      "options": [
+        {
+          "text": "101",
+          "correct": true
+        },
+        {
+          "text": "96",
+          "correct": false
+        },
+        {
+          "text": "80",
+          "correct": false
+        },
+        {
+          "text": "120",
+          "correct": false
+        }
+      ],
+      "explanation": "La France compte 101 départements dont 5 en outre-mer."
+    },
+    {
+      "id": "q279",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui représente l'État dans un département ?",
+      "options": [
+        {
+          "text": "Le préfet",
+          "correct": true
+        },
+        {
+          "text": "Le maire",
+          "correct": false
+        },
+        {
+          "text": "Le député",
+          "correct": false
+        },
+        {
+          "text": "Le président du conseil départemental",
+          "correct": false
+        }
+      ],
+      "explanation": "Le préfet est le représentant de l'État dans le département et dirige les services de l'État."
+    },
+    {
+      "id": "q280",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui dirige la commune ?",
+      "options": [
+        {
+          "text": "Le maire",
+          "correct": true
+        },
+        {
+          "text": "Le préfet",
+          "correct": false
+        },
+        {
+          "text": "Le Premier ministre",
+          "correct": false
+        },
+        {
+          "text": "Le président de la région",
+          "correct": false
+        }
+      ],
+      "explanation": "Le maire est élu par le conseil municipal, lui-même élu par les citoyens aux élections municipales."
+    },
+    {
+      "id": "q281",
+      "theme": "Système institutionnel et politique",
+      "question": "Est-ce que le président de la République a tous les pouvoirs ?",
+      "options": [
+        {
+          "text": "Non, les pouvoirs sont séparés et limités",
+          "correct": true
+        },
+        {
+          "text": "Oui, il décide de tout",
+          "correct": false
+        },
+        {
+          "text": "Oui, il vote les lois seul",
+          "correct": false
+        },
+        {
+          "text": "Oui, il juge les affaires",
+          "correct": false
+        }
+      ],
+      "explanation": "La séparation des pouvoirs évite qu'une seule personne les détienne tous."
+    },
+    {
+      "id": "q282",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui est le préfet ?",
+      "options": [
+        {
+          "text": "Le représentant de l'État dans le département",
+          "correct": true
+        },
+        {
+          "text": "Le maire de la préfecture",
+          "correct": false
+        },
+        {
+          "text": "Le chef de la police",
+          "correct": false
+        },
+        {
+          "text": "Un juge",
+          "correct": false
+        }
+      ],
+      "explanation": "Le préfet dirige les services de l'État dans un département."
+    },
+    {
+      "id": "q283",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel est le rôle du Parlement ?",
+      "options": [
+        {
+          "text": "Voter les lois et contrôler le Gouvernement",
+          "correct": true
+        },
+        {
+          "text": "Appliquer les lois sur le territoire",
+          "correct": false
+        },
+        {
+          "text": "Rendre la justice",
+          "correct": false
+        },
+        {
+          "text": "Nommer le Premier ministre",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Parlement vote la loi et vérifie que le Gouvernement agit selon la loi."
+    },
+    {
+      "id": "q284",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel est le régime politique de la France aujourd'hui ?",
+      "options": [
+        {
+          "text": "Une République démocratique",
+          "correct": true
+        },
+        {
+          "text": "Une monarchie constitutionnelle",
+          "correct": false
+        },
+        {
+          "text": "Un empire",
+          "correct": false
+        },
+        {
+          "text": "Une dictature militaire",
+          "correct": false
+        }
+      ],
+      "explanation": "La France est une République démocratique depuis 1958 : le pouvoir vient du peuple."
+    },
+    {
+      "id": "q285",
+      "theme": "Système institutionnel et politique",
+      "question": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+      "options": [
+        {
+          "text": "27",
+          "correct": true
+        },
+        {
+          "text": "25",
+          "correct": false
+        },
+        {
+          "text": "28",
+          "correct": false
+        },
+        {
+          "text": "30",
+          "correct": false
+        }
+      ],
+      "explanation": "L'Union européenne compte 27 États membres depuis le départ du Royaume-Uni en 2020."
+    },
+    {
+      "id": "q286",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel État n'est pas membre de l'Union européenne ?",
+      "options": [
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        },
+        {
+          "text": "L'Irlande",
+          "correct": false
+        },
+        {
+          "text": "La Croatie",
+          "correct": false
+        }
+      ],
+      "explanation": "La Suisse n'est pas membre de l'Union européenne."
+    },
+    {
+      "id": "q287",
+      "theme": "Système institutionnel et politique",
+      "question": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+      "options": [
+        {
+          "text": "Être citoyen d'un pays de l'Union européenne",
+          "correct": true
+        },
+        {
+          "text": "Être né en France",
+          "correct": false
+        },
+        {
+          "text": "Avoir plus de 25 ans",
+          "correct": false
+        },
+        {
+          "text": "Être propriétaire",
+          "correct": false
+        }
+      ],
+      "explanation": "Il faut aussi résider en France, être majeur et inscrit sur les listes."
+    },
+    {
+      "id": "q288",
+      "theme": "Système institutionnel et politique",
+      "question": "À quelle fréquence les élections européennes sont-elles organisées ?",
+      "options": [
+        {
+          "text": "Tous les cinq ans",
+          "correct": true
+        },
+        {
+          "text": "Tous les trois ans",
+          "correct": false
+        },
+        {
+          "text": "Tous les quatre ans",
+          "correct": false
+        },
+        {
+          "text": "Tous les six ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Les élections européennes ont lieu tous les cinq ans ; les citoyens de l'Union européenne élisent les députés européens."
+    },
+    {
+      "id": "q289",
+      "theme": "Système institutionnel et politique",
+      "question": "Quel pays est un pays fondateur de l'Union européenne ?",
+      "options": [
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": false
+        },
+        {
+          "text": "La Pologne",
+          "correct": false
+        }
+      ],
+      "explanation": "L'Allemagne est l'un des six pays fondateurs de la CEE en 1957."
+    },
+    {
+      "id": "q290",
+      "theme": "Système institutionnel et politique",
+      "question": "Quelle est la monnaie utilisée en France ?",
+      "options": [
+        {
+          "text": "L'euro",
+          "correct": true
+        },
+        {
+          "text": "Le franc",
+          "correct": false
+        },
+        {
+          "text": "Le dollar",
+          "correct": false
+        },
+        {
+          "text": "La livre sterling",
+          "correct": false
+        }
+      ],
+      "explanation": "L'euro est la monnaie officielle de la France depuis 2002, avec plusieurs autres pays de l'Union européenne."
+    },
+    {
+      "id": "q291",
+      "theme": "Système institutionnel et politique",
+      "question": "Qui élit les députés européens ?",
+      "options": [
+        {
+          "text": "Les citoyens de l'Union européenne",
+          "correct": true
+        },
+        {
+          "text": "Les chefs d'État",
+          "correct": false
+        },
+        {
+          "text": "Les gouvernements nationaux",
+          "correct": false
+        },
+        {
+          "text": "Les commissaires européens",
+          "correct": false
+        }
+      ],
+      "explanation": "Les eurodéputés sont élus tous les cinq ans."
+    },
+    {
+      "id": "q292",
+      "theme": "Système institutionnel et politique",
+      "question": "Quand célèbre-t-on la journée de l'Europe ?",
+      "options": [
+        {
+          "text": "Le 9 mai",
+          "correct": true
+        },
+        {
+          "text": "Le 14 juillet",
+          "correct": false
+        },
+        {
+          "text": "Le 8 mai",
+          "correct": false
+        },
+        {
+          "text": "Le 11 novembre",
+          "correct": false
+        }
+      ],
+      "explanation": "La Journée de l'Europe rappelle la déclaration Schuman du 9 mai 1950."
+    },
+    {
+      "id": "q293",
+      "theme": "Droits et devoirs",
+      "question": "Comment s'appelle la Constitution actuelle de la France ?",
+      "options": [
+        {
+          "text": "La Constitution de la Ve République",
+          "correct": true
+        },
+        {
+          "text": "La Constitution de la IVe République",
+          "correct": false
+        },
+        {
+          "text": "La Charte de 1814",
+          "correct": false
+        },
+        {
+          "text": "Le Code civil de 1804",
+          "correct": false
+        }
+      ],
+      "explanation": "La Constitution actuelle est celle du 4 octobre 1958, texte fondateur de la Ve République."
+    },
+    {
+      "id": "q294",
+      "theme": "Droits et devoirs",
+      "question": "Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ?",
+      "options": [
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "correct": true
+        },
+        {
+          "text": "Le Code civil",
+          "correct": false
+        },
+        {
+          "text": "La Charte de l'environnement",
+          "correct": false
+        },
+        {
+          "text": "Le Code de la route",
+          "correct": false
+        }
+      ],
+      "explanation": "La Déclaration de 1789 affirme les droits et libertés ainsi que leurs limites."
+    },
+    {
+      "id": "q295",
+      "theme": "Droits et devoirs",
+      "question": "Concernant les droits individuels, quelle proposition est correcte ?",
+      "options": [
+        {
+          "text": "Ils sont limités par les droits des autres",
+          "correct": true
+        },
+        {
+          "text": "Ils sont absolus et sans limite",
+          "correct": false
+        },
+        {
+          "text": "Ils ne s'appliquent qu'aux citoyens français",
+          "correct": false
+        },
+        {
+          "text": "Ils changent selon la religion",
+          "correct": false
+        }
+      ],
+      "explanation": "Selon l'article 4 de la Déclaration de 1789, la liberté s'arrête là où commence celle des autres."
+    },
+    {
+      "id": "q296",
+      "theme": "Droits et devoirs",
+      "question": "De quelle année date la Déclaration des droits de l'homme et du citoyen ?",
+      "options": [
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1848",
+          "correct": false
+        },
+        {
+          "text": "1905",
+          "correct": false
+        },
+        {
+          "text": "1958",
+          "correct": false
+        }
+      ],
+      "explanation": "La Déclaration a été adoptée le 26 août 1789, pendant la Révolution française."
+    },
+    {
+      "id": "q297",
+      "theme": "Droits et devoirs",
+      "question": "Lequel de ces droits est un droit fondamental ?",
+      "options": [
+        {
+          "text": "La dignité de la personne humaine",
+          "correct": true
+        },
+        {
+          "text": "Le droit de ne pas payer d'impôts",
+          "correct": false
+        },
+        {
+          "text": "Le droit de ne pas respecter la loi",
+          "correct": false
+        },
+        {
+          "text": "Le droit de choisir ses voisins",
+          "correct": false
+        }
+      ],
+      "explanation": "La dignité humaine est le socle de tous les droits fondamentaux : chaque personne mérite le respect, sans condition."
+    },
+    {
+      "id": "q298",
+      "theme": "Droits et devoirs",
+      "question": "Parmi ces textes, lequel garantit les droits et libertés en France ?",
+      "options": [
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "correct": true
+        },
+        {
+          "text": "Le traité de Versailles",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Rome",
+          "correct": false
+        },
+        {
+          "text": "Le Code de la route",
+          "correct": false
+        }
+      ],
+      "explanation": "La Déclaration de 1789 et la Constitution garantissent les droits et libertés fondamentaux."
+    },
+    {
+      "id": "q299",
+      "theme": "Droits et devoirs",
+      "question": "Qu'est-ce que la liberté d'expression ?",
+      "options": [
+        {
+          "text": "Le droit de dire, d'écrire et de publier ses opinions dans les limites de la loi",
+          "correct": true
+        },
+        {
+          "text": "Le droit d'insulter qui l'on veut",
+          "correct": false
+        },
+        {
+          "text": "Un droit réservé aux journalistes",
+          "correct": false
+        },
+        {
+          "text": "Le droit de dire seulement ce que le Gouvernement autorise",
+          "correct": false
+        }
+      ],
+      "explanation": "La liberté d'expression est garantie par la Déclaration de 1789. Les insultes, la haine et la négation de la Shoah sont punies par la loi."
+    },
+    {
+      "id": "q300",
+      "theme": "Droits et devoirs",
+      "question": "Quel droit permet à une personne de se défendre devant la justice ?",
+      "options": [
+        {
+          "text": "Le droit à un avocat et à un procès équitable",
+          "correct": true
+        },
+        {
+          "text": "Le droit de grève",
+          "correct": false
+        },
+        {
+          "text": "Le droit de propriété",
+          "correct": false
+        },
+        {
+          "text": "Le droit de vote",
+          "correct": false
+        }
+      ],
+      "explanation": "Les droits de la défense comprennent le procès équitable, la présomption d'innocence, le droit à un avocat et le droit au silence."
+    },
+    {
+      "id": "q301",
+      "theme": "Droits et devoirs",
+      "question": "Quel est le texte fondateur établissant en France les droits et les devoirs de chaque citoyen ?",
+      "options": [
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "correct": true
+        },
+        {
+          "text": "Le Code civil de 1804",
+          "correct": false
+        },
+        {
+          "text": "La Charte des Nations unies",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Maastricht",
+          "correct": false
+        }
+      ],
+      "explanation": "La Déclaration de 1789 fixe les droits et les devoirs du citoyen."
+    },
+    {
+      "id": "q302",
+      "theme": "Droits et devoirs",
+      "question": "Quel texte a été adopté pendant la Révolution française ?",
+      "options": [
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "correct": true
+        },
+        {
+          "text": "La Constitution de 1958",
+          "correct": false
+        },
+        {
+          "text": "Le Code civil",
+          "correct": false
+        },
+        {
+          "text": "La Charte de l'environnement",
+          "correct": false
+        }
+      ],
+      "explanation": "La Déclaration a été adoptée le 26 août 1789, pendant la Révolution française."
+    },
+    {
+      "id": "q303",
+      "theme": "Droits et devoirs",
+      "question": "Quelle liberté permet à une personne de ne pas avoir de religion ?",
+      "options": [
+        {
+          "text": "La liberté de conscience",
+          "correct": true
+        },
+        {
+          "text": "La liberté d'association",
+          "correct": false
+        },
+        {
+          "text": "La liberté de la presse",
+          "correct": false
+        },
+        {
+          "text": "La liberté de circulation",
+          "correct": false
+        }
+      ],
+      "explanation": "La liberté de conscience permet de croire, de ne pas croire ou de changer de religion."
+    },
+    {
+      "id": "q304",
+      "theme": "Droits et devoirs",
+      "question": "Une femme peut avorter :",
+      "options": [
+        {
+          "text": "Si elle le souhaite, dans le cadre légal",
+          "correct": true
+        },
+        {
+          "text": "Seulement avec l'accord de son mari",
+          "correct": false
+        },
+        {
+          "text": "Seulement si elle est majeure",
+          "correct": false
+        },
+        {
+          "text": "Seulement si elle est mariée",
+          "correct": false
+        }
+      ],
+      "explanation": "L'IVG est un droit de toute femme, sans condition d'âge ni autorisation du conjoint."
+    },
+    {
+      "id": "q305",
+      "theme": "Droits et devoirs",
+      "question": "Est-il toujours possible de divorcer ?",
+      "options": [
+        {
+          "text": "Oui, chacun peut mettre fin à son mariage",
+          "correct": true
+        },
+        {
+          "text": "Non, jamais pour un mariage religieux",
+          "correct": false
+        },
+        {
+          "text": "Non, il faut l'accord de la famille",
+          "correct": false
+        },
+        {
+          "text": "Non, seulement en cas de faute",
+          "correct": false
+        }
+      ],
+      "explanation": "Le divorce met fin au mariage sans avoir besoin de prouver une faute."
+    },
+    {
+      "id": "q306",
+      "theme": "Droits et devoirs",
+      "question": "La peine de mort est :",
+      "options": [
+        {
+          "text": "Abolie depuis 1981",
+          "correct": true
+        },
+        {
+          "text": "Autorisée pour les meurtres",
+          "correct": false
+        },
+        {
+          "text": "Autorisée pour le terrorisme",
+          "correct": false
+        },
+        {
+          "text": "Suspendue jusqu'en 2017",
+          "correct": false
+        }
+      ],
+      "explanation": "La loi du 9 octobre 1981 abolit la peine de mort ; elle est inscrite dans la Constitution depuis 2007 (article 66-1)."
+    },
+    {
+      "id": "q307",
+      "theme": "Droits et devoirs",
+      "question": "Concernant les limites aux libertés individuelles, quelle proposition est correcte ?",
+      "options": [
+        {
+          "text": "Elles sont limitées par la loi et par les droits des autres",
+          "correct": true
+        },
+        {
+          "text": "Elles n'ont aucune limite",
+          "correct": false
+        },
+        {
+          "text": "Elles sont limitées par la tradition seule",
+          "correct": false
+        },
+        {
+          "text": "Elles dépendent de l'humeur de l'État",
+          "correct": false
+        }
+      ],
+      "explanation": "Les libertés sont limitées par l'intérêt général, l'ordre public et la dignité."
+    },
+    {
+      "id": "q308",
+      "theme": "Droits et devoirs",
+      "question": "En France, est-ce légal d'être marié à plusieurs personnes en même temps ?",
+      "options": [
+        {
+          "text": "Non, c'est interdit",
+          "correct": true
+        },
+        {
+          "text": "Oui, si tous les conjoints sont d'accord",
+          "correct": false
+        },
+        {
+          "text": "Oui, si le mariage est religieux",
+          "correct": false
+        },
+        {
+          "text": "Oui, pour les personnes étrangères",
+          "correct": false
+        }
+      ],
+      "explanation": "Le mariage unit deux personnes et seul le mariage civil est reconnu. Être marié à plusieurs personnes en même temps (bigamie) est un délit."
+    },
+    {
+      "id": "q309",
+      "theme": "Droits et devoirs",
+      "question": "Faut-il réduire ses déchets ?",
+      "options": [
+        {
+          "text": "Oui, pour protéger l'environnement",
+          "correct": true
+        },
+        {
+          "text": "Non, c'est facultatif",
+          "correct": false
+        },
+        {
+          "text": "Non, c'est réservé aux entreprises",
+          "correct": false
+        },
+        {
+          "text": "Non, c'est interdit",
+          "correct": false
+        }
+      ],
+      "explanation": "Chacun a l'obligation d'agir pour l'environnement, notamment en réduisant ses déchets."
+    },
+    {
+      "id": "q310",
+      "theme": "Droits et devoirs",
+      "question": "Jeter une bouteille dans la rue est :",
+      "options": [
+        {
+          "text": "Interdit et puni d'une amende",
+          "correct": true
+        },
+        {
+          "text": "Autorisé si la bouteille est en verre",
+          "correct": false
+        },
+        {
+          "text": "Autorisé le soir",
+          "correct": false
+        },
+        {
+          "text": "Toléré si la rue est vide",
+          "correct": false
+        }
+      ],
+      "explanation": "Jeter des déchets sur la voie publique est interdit."
+    },
+    {
+      "id": "q311",
+      "theme": "Droits et devoirs",
+      "question": "Pourquoi les libertés individuelles peuvent-elles être limitées ?",
+      "options": [
+        {
+          "text": "Pour protéger les droits des autres et l'ordre public",
+          "correct": true
+        },
+        {
+          "text": "Pour punir certaines personnes",
+          "correct": false
+        },
+        {
+          "text": "Pour favoriser le Gouvernement",
+          "correct": false
+        },
+        {
+          "text": "Pour empêcher de s'exprimer",
+          "correct": false
+        }
+      ],
+      "explanation": "Nos libertés sont limitées par l'intérêt général et par les libertés des autres."
+    },
+    {
+      "id": "q312",
+      "theme": "Droits et devoirs",
+      "question": "Que doit faire une personne en cas d'accident ?",
+      "options": [
+        {
+          "text": "Porter secours ou appeler les secours",
+          "correct": true
+        },
+        {
+          "text": "S'éloigner rapidement",
+          "correct": false
+        },
+        {
+          "text": "Attendre qu'un policier passe",
+          "correct": false
+        },
+        {
+          "text": "Filmer la scène",
+          "correct": false
+        }
+      ],
+      "explanation": "Il faut porter assistance à une personne en danger, sinon on peut être condamné."
+    },
+    {
+      "id": "q313",
+      "theme": "Droits et devoirs",
+      "question": "Que permet la citoyenneté française ?",
+      "options": [
+        {
+          "text": "Voter et se présenter aux élections",
+          "correct": true
+        },
+        {
+          "text": "Ne pas payer d'impôts",
+          "correct": false
+        },
+        {
+          "text": "Ne pas respecter certaines règles",
+          "correct": false
+        },
+        {
+          "text": "Voyager sans passeport partout",
+          "correct": false
+        }
+      ],
+      "explanation": "Les citoyens ont des droits civiques et politiques, mais aussi des devoirs."
+    },
+    {
+      "id": "q314",
+      "theme": "Droits et devoirs",
+      "question": "Que risque une personne qui ne respecte pas la loi ?",
+      "options": [
+        {
+          "text": "Une sanction (amende, voire prison selon la gravité)",
+          "correct": true
+        },
+        {
+          "text": "Rien, si c'est la première fois",
+          "correct": false
+        },
+        {
+          "text": "Seulement un avertissement oral",
+          "correct": false
+        },
+        {
+          "text": "Seulement de perdre son travail",
+          "correct": false
+        }
+      ],
+      "explanation": "Le non-respect des lois peut entraîner des sanctions prononcées par le juge selon la gravité de l'infraction."
+    },
+    {
+      "id": "q315",
+      "theme": "Droits et devoirs",
+      "question": "Quel est le rôle de la gendarmerie ?",
+      "options": [
+        {
+          "text": "Assurer la sécurité en zone rurale et sur les routes",
+          "correct": true
+        },
+        {
+          "text": "Juger les infractions",
+          "correct": false
+        },
+        {
+          "text": "Voter les lois",
+          "correct": false
+        },
+        {
+          "text": "Diriger les écoles",
+          "correct": false
+        }
+      ],
+      "explanation": "La gendarmerie agit surtout en zone rurale et périurbaine ; ses membres sont des militaires."
+    },
+    {
+      "id": "q316",
+      "theme": "Droits et devoirs",
+      "question": "Quel est le rôle de la police ?",
+      "options": [
+        {
+          "text": "Assurer la sécurité et l'ordre public en ville",
+          "correct": true
+        },
+        {
+          "text": "Juger les infractions",
+          "correct": false
+        },
+        {
+          "text": "Voter les lois",
+          "correct": false
+        },
+        {
+          "text": "Diriger les écoles",
+          "correct": false
+        }
+      ],
+      "explanation": "La police agit principalement en ville."
+    },
+    {
+      "id": "q317",
+      "theme": "Droits et devoirs",
+      "question": "Qu'est-ce qu'une infraction ?",
+      "options": [
+        {
+          "text": "Un acte ou un comportement interdit par la loi",
+          "correct": true
+        },
+        {
+          "text": "Un document administratif",
+          "correct": false
+        },
+        {
+          "text": "Une décision de l'employeur",
+          "correct": false
+        },
+        {
+          "text": "Un droit reconnu à chaque personne",
+          "correct": false
+        }
+      ],
+      "explanation": "Il existe trois types d'infractions, du moins grave au plus grave : la contravention, le délit et le crime."
+    },
+    {
+      "id": "q318",
+      "theme": "Droits et devoirs",
+      "question": "Comment peut-on réduire ses déchets ?",
+      "options": [
+        {
+          "text": "En limitant les emballages et en réutilisant les objets",
+          "correct": true
+        },
+        {
+          "text": "En brûlant ses déchets",
+          "correct": false
+        },
+        {
+          "text": "En les jetant dans la nature",
+          "correct": false
+        },
+        {
+          "text": "En achetant plus de produits jetables",
+          "correct": false
+        }
+      ],
+      "explanation": "Réduire, réutiliser et recycler sont des gestes pour protéger l'environnement."
+    },
+    {
+      "id": "q319",
+      "theme": "Droits et devoirs",
+      "question": "Déposer une machine à laver cassée sur le trottoir est :",
+      "options": [
+        {
+          "text": "Interdit : c'est un dépôt sauvage",
+          "correct": true
+        },
+        {
+          "text": "Autorisé si l'objet est cassé",
+          "correct": false
+        },
+        {
+          "text": "Autorisé le week-end",
+          "correct": false
+        },
+        {
+          "text": "Toléré avec un panneau",
+          "correct": false
+        }
+      ],
+      "explanation": "Les encombrants doivent être portés en déchetterie ou collectés selon les règles de la commune."
+    },
+    {
+      "id": "q320",
+      "theme": "Droits et devoirs",
+      "question": "En quoi consiste la traite des êtres humains ?",
+      "options": [
+        {
+          "text": "Recruter, transporter ou héberger une personne pour l'exploiter",
+          "correct": true
+        },
+        {
+          "text": "Vendre des produits sans autorisation",
+          "correct": false
+        },
+        {
+          "text": "Voyager sans visa",
+          "correct": false
+        },
+        {
+          "text": "Travailler sans contrat",
+          "correct": false
+        }
+      ],
+      "explanation": "La traite des êtres humains est interdite en France."
+    },
+    {
+      "id": "q321",
+      "theme": "Droits et devoirs",
+      "question": "Que doit faire une victime de violences ?",
+      "options": [
+        {
+          "text": "Demander de l'aide et porter plainte",
+          "correct": true
+        },
+        {
+          "text": "Se taire pour protéger sa famille",
+          "correct": false
+        },
+        {
+          "text": "Régler le problème seule",
+          "correct": false
+        },
+        {
+          "text": "Attendre que cela passe",
+          "correct": false
+        }
+      ],
+      "explanation": "En cas de violences, on peut appeler le 17 ou le 3919 et porter plainte."
+    },
+    {
+      "id": "q322",
+      "theme": "Droits et devoirs",
+      "question": "Quelle est l'infraction la plus grave ?",
+      "options": [
+        {
+          "text": "Le crime",
+          "correct": true
+        },
+        {
+          "text": "Le délit",
+          "correct": false
+        },
+        {
+          "text": "La contravention",
+          "correct": false
+        },
+        {
+          "text": "L'amende",
+          "correct": false
+        }
+      ],
+      "explanation": "Le crime est l'infraction la plus grave ; il est jugé par la cour d'assises ou la cour criminelle."
+    },
+    {
+      "id": "q323",
+      "theme": "Histoire, géographie et culture",
+      "question": "En quelle année a débuté la Révolution française ?",
+      "options": [
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1792",
+          "correct": false
+        },
+        {
+          "text": "1804",
+          "correct": false
+        },
+        {
+          "text": "1848",
+          "correct": false
+        }
+      ],
+      "explanation": "La Révolution française démarre en 1789 avec la convocation des États généraux, puis la prise de la Bastille le 14 juillet."
+    },
+    {
+      "id": "q324",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Napoléon Ier ?",
+      "options": [
+        {
+          "text": "Un général devenu Premier consul puis empereur des Français",
+          "correct": true
+        },
+        {
+          "text": "Un roi de France avant la Révolution",
+          "correct": false
+        },
+        {
+          "text": "Le premier président de la Ve République",
+          "correct": false
+        },
+        {
+          "text": "Un chef de la Résistance",
+          "correct": false
+        }
+      ],
+      "explanation": "Napoléon Bonaparte prend le pouvoir en 1799, est proclamé empereur en 1804 et promulgue le Code civil en 1804."
+    },
+    {
+      "id": "q325",
+      "theme": "Histoire, géographie et culture",
+      "question": "Lequel de ces personnages historiques est français ?",
+      "options": [
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Winston Churchill",
+          "correct": false
+        },
+        {
+          "text": "Abraham Lincoln",
+          "correct": false
+        },
+        {
+          "text": "Otto von Bismarck",
+          "correct": false
+        }
+      ],
+      "explanation": "Charles de Gaulle est le fondateur de la Ve République."
+    },
+    {
+      "id": "q326",
+      "theme": "Histoire, géographie et culture",
+      "question": "Dans quelle République est-on aujourd'hui ?",
+      "options": [
+        {
+          "text": "La Ve République",
+          "correct": true
+        },
+        {
+          "text": "La IVe République",
+          "correct": false
+        },
+        {
+          "text": "La IIIe République",
+          "correct": false
+        },
+        {
+          "text": "La Ire République",
+          "correct": false
+        }
+      ],
+      "explanation": "La France vit sous la Ve République depuis 1958."
+    },
+    {
+      "id": "q327",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qu'est-ce que la Shoah ?",
+      "options": [
+        {
+          "text": "Le génocide des Juifs organisé par l'Allemagne nazie",
+          "correct": true
+        },
+        {
+          "text": "Une bataille de la Première Guerre mondiale",
+          "correct": false
+        },
+        {
+          "text": "Un traité de paix de 1919",
+          "correct": false
+        },
+        {
+          "text": "Une loi de Vichy sur les écoles",
+          "correct": false
+        }
+      ],
+      "explanation": "Environ six millions de Juifs ont été assassinés pendant la Seconde Guerre mondiale."
+    },
+    {
+      "id": "q328",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quel pays ou région du monde a été colonisé par la France ?",
+      "options": [
+        {
+          "text": "L'Algérie",
+          "correct": true
+        },
+        {
+          "text": "La Suisse",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "Le Portugal",
+          "correct": false
+        }
+      ],
+      "explanation": "L'Algérie a été conquise en 1830 et est devenue indépendante en 1962."
+    },
+    {
+      "id": "q329",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+      "options": [
+        {
+          "text": "Jules Ferry",
+          "correct": true
+        },
+        {
+          "text": "Napoléon Bonaparte",
+          "correct": false
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": false
+        },
+        {
+          "text": "Victor Hugo",
+          "correct": false
+        }
+      ],
+      "explanation": "Les lois de Jules Ferry (1881-1882), sous la IIIe République, rendent l'école primaire publique gratuite, laïque et obligatoire."
+    },
+    {
+      "id": "q330",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quand a eu lieu la Seconde Guerre mondiale ?",
+      "options": [
+        {
+          "text": "De 1939 à 1945",
+          "correct": true
+        },
+        {
+          "text": "De 1914 à 1918",
+          "correct": false
+        },
+        {
+          "text": "De 1950 à 1960",
+          "correct": false
+        },
+        {
+          "text": "De 1870 à 1871",
+          "correct": false
+        }
+      ],
+      "explanation": "La guerre commence le 1er septembre 1939 et se termine en 1945."
+    },
+    {
+      "id": "q331",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quand a eu lieu la Première Guerre mondiale ?",
+      "options": [
+        {
+          "text": "De 1914 à 1918",
+          "correct": true
+        },
+        {
+          "text": "De 1939 à 1945",
+          "correct": false
+        },
+        {
+          "text": "De 1870 à 1871",
+          "correct": false
+        },
+        {
+          "text": "De 1950 à 1960",
+          "correct": false
+        }
+      ],
+      "explanation": "La Première Guerre mondiale commence en 1914 et se termine par l'armistice du 11 novembre 1918."
+    },
+    {
+      "id": "q332",
+      "theme": "Histoire, géographie et culture",
+      "question": "En quelle année a été créée la Communauté économique européenne (CEE) ?",
+      "options": [
+        {
+          "text": "1957",
+          "correct": true
+        },
+        {
+          "text": "1951",
+          "correct": false
+        },
+        {
+          "text": "1992",
+          "correct": false
+        },
+        {
+          "text": "2002",
+          "correct": false
+        }
+      ],
+      "explanation": "La CEE est créée en 1957 par le traité de Rome."
+    },
+    {
+      "id": "q333",
+      "theme": "Histoire, géographie et culture",
+      "question": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+      "options": [
+        {
+          "text": "L'armistice de la Première Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "La fin de la Seconde Guerre mondiale",
+          "correct": false
+        },
+        {
+          "text": "La prise de la Bastille",
+          "correct": false
+        },
+        {
+          "text": "L'abolition de l'esclavage",
+          "correct": false
+        }
+      ],
+      "explanation": "L'armistice est signé le 11 novembre 1918."
+    },
+    {
+      "id": "q334",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui a été le premier Président élu sous la Ve République ?",
+      "options": [
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Georges Pompidou",
+          "correct": false
+        },
+        {
+          "text": "François Mitterrand",
+          "correct": false
+        },
+        {
+          "text": "Napoléon III",
+          "correct": false
+        }
+      ],
+      "explanation": "De Gaulle fonde la Ve République et en est le premier président."
+    },
+    {
+      "id": "q335",
+      "theme": "Histoire, géographie et culture",
+      "question": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?",
+      "options": [
+        {
+          "text": "1848",
+          "correct": true
+        },
+        {
+          "text": "1794",
+          "correct": false
+        },
+        {
+          "text": "1802",
+          "correct": false
+        },
+        {
+          "text": "1905",
+          "correct": false
+        }
+      ],
+      "explanation": "L'esclavage est définitivement aboli par le décret du 27 avril 1848."
+    },
+    {
+      "id": "q336",
+      "theme": "Histoire, géographie et culture",
+      "question": "Depuis quelle année l'école publique est-elle gratuite ?",
+      "options": [
+        {
+          "text": "1881",
+          "correct": true
+        },
+        {
+          "text": "1789",
+          "correct": false
+        },
+        {
+          "text": "1905",
+          "correct": false
+        },
+        {
+          "text": "1946",
+          "correct": false
+        }
+      ],
+      "explanation": "La gratuité de l'école publique date de 1881. La loi de 1882 a ensuite rendu l'école primaire laïque et obligatoire ; la fiche cite cette date pour l'école gratuite, laïque et obligatoire dans son ensemble."
+    },
+    {
+      "id": "q337",
+      "theme": "Histoire, géographie et culture",
+      "question": "Combien y a-t-il eu de républiques en France ?",
+      "options": [
+        {
+          "text": "Cinq",
+          "correct": true
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": false
+        }
+      ],
+      "explanation": "La France a connu cinq républiques, de la Ire à la Ve."
+    },
+    {
+      "id": "q338",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était le roi de France au moment de la Révolution française ?",
+      "options": [
+        {
+          "text": "Louis XVI",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": false
+        },
+        {
+          "text": "Henri IV",
+          "correct": false
+        },
+        {
+          "text": "Charles X",
+          "correct": false
+        }
+      ],
+      "explanation": "Louis XVI règne en 1789 et est renversé en 1792."
+    },
+    {
+      "id": "q339",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui a fondé la Ve République ?",
+      "options": [
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Georges Clemenceau",
+          "correct": false
+        },
+        {
+          "text": "Napoléon Bonaparte",
+          "correct": false
+        },
+        {
+          "text": "Jean Moulin",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Gouvernement du général de Gaulle rédige la Constitution de 1958."
+    },
+    {
+      "id": "q340",
+      "theme": "Histoire, géographie et culture",
+      "question": "Que célèbre-t-on le 14 juillet ?",
+      "options": [
+        {
+          "text": "La fête nationale",
+          "correct": true
+        },
+        {
+          "text": "La fin de la guerre de 1914",
+          "correct": false
+        },
+        {
+          "text": "L'abolition de l'esclavage",
+          "correct": false
+        },
+        {
+          "text": "La libération de Paris",
+          "correct": false
+        }
+      ],
+      "explanation": "Le 14 juillet est la fête nationale depuis 1880."
+    },
+    {
+      "id": "q341",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle guerre a eu lieu entre 1914 et 1918 ?",
+      "options": [
+        {
+          "text": "La Première Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Cent Ans",
+          "correct": false
+        },
+        {
+          "text": "La guerre d'Algérie",
+          "correct": false
+        },
+        {
+          "text": "La Seconde Guerre mondiale",
+          "correct": false
+        }
+      ],
+      "explanation": "La Première Guerre mondiale dure de 1914 à 1918."
+    },
+    {
+      "id": "q342",
+      "theme": "Histoire, géographie et culture",
+      "question": "Pourquoi l'année 1958 est importante pour la France ?",
+      "options": [
+        {
+          "text": "La Ve République est instaurée",
+          "correct": true
+        },
+        {
+          "text": "La Révolution française commence",
+          "correct": false
+        },
+        {
+          "text": "La Première Guerre mondiale se termine",
+          "correct": false
+        },
+        {
+          "text": "L'euro est créé",
+          "correct": false
+        }
+      ],
+      "explanation": "La Constitution de la Ve République date du 4 octobre 1958."
+    },
+    {
+      "id": "q343",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quel fleuve coule en France ?",
+      "options": [
+        {
+          "text": "La Seine",
+          "correct": true
+        },
+        {
+          "text": "Le Danube",
+          "correct": false
+        },
+        {
+          "text": "Le Tibre",
+          "correct": false
+        },
+        {
+          "text": "La Tamise",
+          "correct": false
+        }
+      ],
+      "explanation": "La Seine, la Loire, la Garonne, le Rhône et le Rhin sont des fleuves français."
+    },
+    {
+      "id": "q344",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle ville est française ?",
+      "options": [
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Milan",
+          "correct": false
+        },
+        {
+          "text": "Genève",
+          "correct": false
+        },
+        {
+          "text": "Bruxelles",
+          "correct": false
+        }
+      ],
+      "explanation": "Lyon est la troisième métropole de France."
+    },
+    {
+      "id": "q345",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quel océan borde la côte ouest française ?",
+      "options": [
+        {
+          "text": "L'océan Atlantique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": false
+        },
+        {
+          "text": "L'océan Pacifique",
+          "correct": false
+        },
+        {
+          "text": "La mer Baltique",
+          "correct": false
+        }
+      ],
+      "explanation": "La façade ouest de la France est bordée par l'Atlantique."
+    },
+    {
+      "id": "q346",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qu'est-ce que Paris ?",
+      "options": [
+        {
+          "text": "La capitale de la France",
+          "correct": true
+        },
+        {
+          "text": "Une région française",
+          "correct": false
+        },
+        {
+          "text": "Une ville de la Loire",
+          "correct": false
+        },
+        {
+          "text": "Un département de Normandie",
+          "correct": false
+        }
+      ],
+      "explanation": "Paris est la capitale et le cœur politique du pays."
+    },
+    {
+      "id": "q347",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle est la capitale de la France ?",
+      "options": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": false
+        },
+        {
+          "text": "Bordeaux",
+          "correct": false
+        }
+      ],
+      "explanation": "Paris est la capitale et le cœur politique, économique et administratif du pays."
+    },
+    {
+      "id": "q348",
+      "theme": "Histoire, géographie et culture",
+      "question": "Sur quel continent se situe la France métropolitaine ?",
+      "options": [
+        {
+          "text": "L'Europe",
+          "correct": true
+        },
+        {
+          "text": "L'Afrique",
+          "correct": false
+        },
+        {
+          "text": "L'Asie",
+          "correct": false
+        },
+        {
+          "text": "L'Amérique",
+          "correct": false
+        }
+      ],
+      "explanation": "La France métropolitaine est à l'ouest de l'Europe."
+    },
+    {
+      "id": "q349",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle île est un département d'outre-mer français ?",
+      "options": [
+        {
+          "text": "La Réunion",
+          "correct": true
+        },
+        {
+          "text": "La Corse",
+          "correct": false
+        },
+        {
+          "text": "La Sardaigne",
+          "correct": false
+        },
+        {
+          "text": "Malte",
+          "correct": false
+        }
+      ],
+      "explanation": "La Réunion est un département et région d'outre-mer (DROM). La Corse est en France hexagonale."
+    },
+    {
+      "id": "q350",
+      "theme": "Histoire, géographie et culture",
+      "question": "Combien y a-t-il de régions en France métropolitaine ?",
+      "options": [
+        {
+          "text": "Treize",
+          "correct": true
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        },
+        {
+          "text": "Dix-huit",
+          "correct": false
+        },
+        {
+          "text": "Vingt-deux",
+          "correct": false
+        }
+      ],
+      "explanation": "La France compte 13 régions en métropole et 5 en outre-mer."
+    },
+    {
+      "id": "q351",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle ville est un grand port maritime ?",
+      "options": [
+        {
+          "text": "Le Havre",
+          "correct": true
+        },
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Strasbourg",
+          "correct": false
+        },
+        {
+          "text": "Toulouse",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Havre, Marseille et Dunkerque font partie des grands ports."
+    },
+    {
+      "id": "q352",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle est la mer au sud de la France métropolitaine ?",
+      "options": [
+        {
+          "text": "La Méditerranée",
+          "correct": true
+        },
+        {
+          "text": "La Manche",
+          "correct": false
+        },
+        {
+          "text": "La mer du Nord",
+          "correct": false
+        },
+        {
+          "text": "La mer Baltique",
+          "correct": false
+        }
+      ],
+      "explanation": "La mer Méditerranée borde le sud de la France."
+    },
+    {
+      "id": "q353",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle ville est située au bord de la mer Méditerranée ?",
+      "options": [
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Lille",
+          "correct": false
+        },
+        {
+          "text": "Strasbourg",
+          "correct": false
+        },
+        {
+          "text": "Toulouse",
+          "correct": false
+        }
+      ],
+      "explanation": "Marseille est un grand port sur la Méditerranée."
+    },
+    {
+      "id": "q354",
+      "theme": "Histoire, géographie et culture",
+      "question": "Où se situe la Corse ?",
+      "options": [
+        {
+          "text": "Dans la mer Méditerranée",
+          "correct": true
+        },
+        {
+          "text": "Dans la Manche",
+          "correct": false
+        },
+        {
+          "text": "Dans l'océan Atlantique",
+          "correct": false
+        },
+        {
+          "text": "Dans la mer du Nord",
+          "correct": false
+        }
+      ],
+      "explanation": "La Corse est une île française de la mer Méditerranée, au sud-est de la France continentale."
+    },
+    {
+      "id": "q355",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+      "options": [
+        {
+          "text": "Les Alpes",
+          "correct": true
+        },
+        {
+          "text": "Les Pyrénées",
+          "correct": false
+        },
+        {
+          "text": "Les Vosges",
+          "correct": false
+        },
+        {
+          "text": "Le Jura",
+          "correct": false
+        }
+      ],
+      "explanation": "Les Alpes séparent la France de l'Italie."
+    },
+    {
+      "id": "q356",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Molière ?",
+      "options": [
+        {
+          "text": "Un dramaturge et comédien du XVIIe siècle",
+          "correct": true
+        },
+        {
+          "text": "Un roi de France",
+          "correct": false
+        },
+        {
+          "text": "Un peintre",
+          "correct": false
+        },
+        {
+          "text": "Un compositeur",
+          "correct": false
+        }
+      ],
+      "explanation": "Molière est l'auteur de pièces de théâtre célèbres, comme Le Misanthrope ou Le Malade imaginaire."
+    },
+    {
+      "id": "q357",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Charles Baudelaire ?",
+      "options": [
+        {
+          "text": "Un poète du XIXe siècle",
+          "correct": true
+        },
+        {
+          "text": "Un peintre",
+          "correct": false
+        },
+        {
+          "text": "Un sculpteur",
+          "correct": false
+        },
+        {
+          "text": "Un compositeur",
+          "correct": false
+        }
+      ],
+      "explanation": "Charles Baudelaire est l'auteur des Fleurs du mal."
+    },
+    {
+      "id": "q358",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était George Sand ?",
+      "options": [
+        {
+          "text": "Une écrivaine du XIXe siècle",
+          "correct": true
+        },
+        {
+          "text": "Une reine de France",
+          "correct": false
+        },
+        {
+          "text": "Une chanteuse",
+          "correct": false
+        },
+        {
+          "text": "Une peintre",
+          "correct": false
+        }
+      ],
+      "explanation": "George Sand est le nom de plume d'Aurore Dupin."
+    },
+    {
+      "id": "q359",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Simone de Beauvoir ?",
+      "options": [
+        {
+          "text": "Une écrivaine et philosophe du XXe siècle",
+          "correct": true
+        },
+        {
+          "text": "Une chanteuse",
+          "correct": false
+        },
+        {
+          "text": "Une reine de France",
+          "correct": false
+        },
+        {
+          "text": "Une peintre",
+          "correct": false
+        }
+      ],
+      "explanation": "Simone de Beauvoir est l'auteure du Deuxième Sexe (1949), ouvrage important pour l'égalité entre les femmes et les hommes."
+    },
+    {
+      "id": "q360",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Albert Camus ?",
+      "options": [
+        {
+          "text": "Un écrivain, prix Nobel de littérature",
+          "correct": true
+        },
+        {
+          "text": "Un peintre impressionniste",
+          "correct": false
+        },
+        {
+          "text": "Un compositeur",
+          "correct": false
+        },
+        {
+          "text": "Un sculpteur",
+          "correct": false
+        }
+      ],
+      "explanation": "Albert Camus a reçu le prix Nobel de littérature en 1957."
+    },
+    {
+      "id": "q361",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Paul Cézanne ?",
+      "options": [
+        {
+          "text": "Un peintre",
+          "correct": true
+        },
+        {
+          "text": "Un compositeur",
+          "correct": false
+        },
+        {
+          "text": "Un écrivain",
+          "correct": false
+        },
+        {
+          "text": "Un sculpteur",
+          "correct": false
+        }
+      ],
+      "explanation": "Paul Cézanne est un peintre de la fin du XIXe siècle."
+    },
+    {
+      "id": "q362",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Marc Chagall ?",
+      "options": [
+        {
+          "text": "Un peintre",
+          "correct": true
+        },
+        {
+          "text": "Un compositeur",
+          "correct": false
+        },
+        {
+          "text": "Un écrivain",
+          "correct": false
+        },
+        {
+          "text": "Un architecte",
+          "correct": false
+        }
+      ],
+      "explanation": "Marc Chagall est un peintre du XXe siècle."
+    },
+    {
+      "id": "q363",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Joséphine Baker ?",
+      "options": [
+        {
+          "text": "Une artiste et résistante",
+          "correct": true
+        },
+        {
+          "text": "Une athlète olympique",
+          "correct": false
+        },
+        {
+          "text": "Une reine",
+          "correct": false
+        },
+        {
+          "text": "Une scientifique",
+          "correct": false
+        }
+      ],
+      "explanation": "Joséphine Baker, américaine naturalisée française, a chanté, dansé et résisté."
+    },
+    {
+      "id": "q364",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était une chanteuse française célèbre ?",
+      "options": [
+        {
+          "text": "Édith Piaf",
+          "correct": true
+        },
+        {
+          "text": "Madonna",
+          "correct": false
+        },
+        {
+          "text": "Adele",
+          "correct": false
+        },
+        {
+          "text": "Shakira",
+          "correct": false
+        }
+      ],
+      "explanation": "Édith Piaf est une chanteuse française."
+    },
+    {
+      "id": "q365",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qu'est-ce que le Louvre ?",
+      "options": [
+        {
+          "text": "Un musée à Paris",
+          "correct": true
+        },
+        {
+          "text": "Un château de la Loire",
+          "correct": false
+        },
+        {
+          "text": "Une église",
+          "correct": false
+        },
+        {
+          "text": "Un théâtre",
+          "correct": false
+        }
+      ],
+      "explanation": "Le Louvre est l'un des musées les plus prestigieux au monde, situé à Paris."
+    },
+    {
+      "id": "q366",
+      "theme": "Histoire, géographie et culture",
+      "question": "Qui était Jean de La Fontaine ?",
+      "options": [
+        {
+          "text": "Un poète connu pour ses Fables",
+          "correct": true
+        },
+        {
+          "text": "Un peintre",
+          "correct": false
+        },
+        {
+          "text": "Un général",
+          "correct": false
+        },
+        {
+          "text": "Un architecte",
+          "correct": false
+        }
+      ],
+      "explanation": "Jean de La Fontaine est un écrivain français du XVIIe siècle, célèbre pour ses Fables."
+    },
+    {
+      "id": "q367",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quel écrivain est français ?",
+      "options": [
+        {
+          "text": "Victor Hugo",
+          "correct": true
+        },
+        {
+          "text": "William Shakespeare",
+          "correct": false
+        },
+        {
+          "text": "Johann Wolfgang von Goethe",
+          "correct": false
+        },
+        {
+          "text": "Miguel de Cervantès",
+          "correct": false
+        }
+      ],
+      "explanation": "Victor Hugo est un écrivain français."
+    },
+    {
+      "id": "q368",
+      "theme": "Histoire, géographie et culture",
+      "question": "Dans quelle ville se trouve la tour Eiffel ?",
+      "options": [
+        {
+          "text": "À Paris",
+          "correct": true
+        },
+        {
+          "text": "À Lyon",
+          "correct": false
+        },
+        {
+          "text": "À Marseille",
+          "correct": false
+        },
+        {
+          "text": "À Bordeaux",
+          "correct": false
+        }
+      ],
+      "explanation": "La tour Eiffel est à Paris."
+    },
+    {
+      "id": "q369",
+      "theme": "Histoire, géographie et culture",
+      "question": "Quand célèbre-t-on Noël ?",
+      "options": [
+        {
+          "text": "Le 25 décembre",
+          "correct": true
+        },
+        {
+          "text": "Le 1er janvier",
+          "correct": false
+        },
+        {
+          "text": "Le 14 juillet",
+          "correct": false
+        },
+        {
+          "text": "Le 1er novembre",
+          "correct": false
+        }
+      ],
+      "explanation": "Noël est une fête chrétienne célébrée le 25 décembre."
+    },
+    {
+      "id": "q370",
+      "theme": "Vivre dans la société française",
+      "question": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+      "options": [
+        {
+          "text": "Le 15",
+          "correct": true
+        },
+        {
+          "text": "Le 17",
+          "correct": false
+        },
+        {
+          "text": "Le 18",
+          "correct": false
+        },
+        {
+          "text": "Le 112",
+          "correct": false
+        }
+      ],
+      "explanation": "Le 15 appelle le SAMU pour une urgence médicale."
+    },
+    {
+      "id": "q371",
+      "theme": "Vivre dans la société française",
+      "question": "Quel numéro d'urgence permet d'appeler les pompiers ?",
+      "options": [
+        {
+          "text": "Le 18",
+          "correct": true
+        },
+        {
+          "text": "Le 15",
+          "correct": false
+        },
+        {
+          "text": "Le 17",
+          "correct": false
+        },
+        {
+          "text": "Le 114",
+          "correct": false
+        }
+      ],
+      "explanation": "Le 18 appelle les pompiers."
+    },
+    {
+      "id": "q372",
+      "theme": "Vivre dans la société française",
+      "question": "Après avoir obtenu le permis de conduire, que faut-il faire pour pouvoir conduire sa voiture ?",
+      "options": [
+        {
+          "text": "Souscrire une assurance automobile",
+          "correct": true
+        },
+        {
+          "text": "S'inscrire à France Travail",
+          "correct": false
+        },
+        {
+          "text": "Passer un second examen",
+          "correct": false
+        },
+        {
+          "text": "Payer l'impôt sur le revenu",
+          "correct": false
+        }
+      ],
+      "explanation": "Il faut une assurance avant de conduire sa voiture, ainsi qu'une carte grise à jour."
+    },
+    {
+      "id": "q373",
+      "theme": "Vivre dans la société française",
+      "question": "À quelles conditions un mariage est-il reconnu juridiquement ?",
+      "options": [
+        {
+          "text": "Il doit être célébré civilement par un officier d'état civil",
+          "correct": true
+        },
+        {
+          "text": "Il doit être célébré à l'église",
+          "correct": false
+        },
+        {
+          "text": "Il doit être signé devant notaire",
+          "correct": false
+        },
+        {
+          "text": "Il doit être approuvé par le préfet",
+          "correct": false
+        }
+      ],
+      "explanation": "Seul le mariage civil est reconnu en France."
+    },
+    {
+      "id": "q374",
+      "theme": "Vivre dans la société française",
+      "question": "Quand faut-il déclarer son enfant au service d'état civil de la mairie ?",
+      "options": [
+        {
+          "text": "Dans les 5 jours qui suivent la naissance",
+          "correct": true
+        },
+        {
+          "text": "Dans le mois qui suit la naissance",
+          "correct": false
+        },
+        {
+          "text": "Dans les 3 mois qui suivent la naissance",
+          "correct": false
+        },
+        {
+          "text": "Avant l'entrée à l'école",
+          "correct": false
+        }
+      ],
+      "explanation": "La déclaration de naissance est obligatoire et se fait à la mairie du lieu de naissance. Elle permet d'établir l'acte de naissance."
+    },
+    {
+      "id": "q375",
+      "theme": "Vivre dans la société française",
+      "question": "Le travail non déclaré est :",
+      "options": [
+        {
+          "text": "Illégal et puni par la loi",
+          "correct": true
+        },
+        {
+          "text": "Autorisé pour les étrangers",
+          "correct": false
+        },
+        {
+          "text": "Toléré pour les petits contrats",
+          "correct": false
+        },
+        {
+          "text": "Réservé aux étudiants",
+          "correct": false
+        }
+      ],
+      "explanation": "Le travail non déclaré est interdit et sanctionné."
+    },
+    {
+      "id": "q376",
+      "theme": "Vivre dans la société française",
+      "question": "Que doit faire un employeur pour fixer un salaire ?",
+      "options": [
+        {
+          "text": "Respecter le SMIC et les règles de sa branche",
+          "correct": true
+        },
+        {
+          "text": "Demander l'accord de la mairie",
+          "correct": false
+        },
+        {
+          "text": "Fixer librement, même sous le SMIC",
+          "correct": false
+        },
+        {
+          "text": "Consulter le préfet",
+          "correct": false
+        }
+      ],
+      "explanation": "Le salaire ne peut pas être inférieur au SMIC."
+    },
+    {
+      "id": "q377",
+      "theme": "Vivre dans la société française",
+      "question": "Qu'est-ce que le SMIC ?",
+      "options": [
+        {
+          "text": "Le salaire minimum légal en France",
+          "correct": true
+        },
+        {
+          "text": "Une aide pour les personnes au chômage",
+          "correct": false
+        },
+        {
+          "text": "Un impôt sur le revenu",
+          "correct": false
+        },
+        {
+          "text": "Un contrat de travail",
+          "correct": false
+        }
+      ],
+      "explanation": "Le SMIC (salaire minimum interprofessionnel de croissance) est le salaire minimum : un employeur ne peut pas payer en dessous."
+    },
+    {
+      "id": "q378",
+      "theme": "Vivre dans la société française",
+      "question": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+      "options": [
+        {
+          "text": "S'inscrire à France Travail",
+          "correct": true
+        },
+        {
+          "text": "Aller à la préfecture",
+          "correct": false
+        },
+        {
+          "text": "Ouvrir un compte bancaire",
+          "correct": false
+        },
+        {
+          "text": "Passer le permis",
+          "correct": false
+        }
+      ],
+      "explanation": "France Travail accompagne les demandeurs d'emploi."
+    },
+    {
+      "id": "q379",
+      "theme": "Vivre dans la société française",
+      "question": "Quelle est la durée légale du temps de travail par semaine ?",
+      "options": [
+        {
+          "text": "35 heures",
+          "correct": true
+        },
+        {
+          "text": "39 heures",
+          "correct": false
+        },
+        {
+          "text": "40 heures",
+          "correct": false
+        },
+        {
+          "text": "48 heures",
+          "correct": false
+        }
+      ],
+      "explanation": "La durée légale du travail est de 35 heures par semaine."
+    },
+    {
+      "id": "q380",
+      "theme": "Vivre dans la société française",
+      "question": "Qui est aidé par France Travail ?",
+      "options": [
+        {
+          "text": "Les personnes à la recherche d'un emploi",
+          "correct": true
+        },
+        {
+          "text": "Les retraités",
+          "correct": false
+        },
+        {
+          "text": "Les élèves",
+          "correct": false
+        },
+        {
+          "text": "Les fonctionnaires seulement",
+          "correct": false
+        }
+      ],
+      "explanation": "France Travail aide les demandeurs d'emploi et les entreprises qui recrutent."
+    },
+    {
+      "id": "q381",
+      "theme": "Vivre dans la société française",
+      "question": "Une personne étrangère en situation régulière peut créer son entreprise :",
+      "options": [
+        {
+          "text": "Oui, si son titre de séjour le permet",
+          "correct": true
+        },
+        {
+          "text": "Non, jamais",
+          "correct": false
+        },
+        {
+          "text": "Oui, avec un associé français seulement",
+          "correct": false
+        },
+        {
+          "text": "Oui, après dix ans en France",
+          "correct": false
+        }
+      ],
+      "explanation": "Un étranger en situation régulière peut créer une entreprise selon son titre de séjour : celui-ci doit autoriser l'activité indépendante (par exemple commerçant, entrepreneur ou profession libérale)."
+    },
+    {
+      "id": "q382",
+      "theme": "Vivre dans la société française",
+      "question": "Une femme peut-elle créer son entreprise ?",
+      "options": [
+        {
+          "text": "Oui, comme un homme",
+          "correct": true
+        },
+        {
+          "text": "Non, il faut l'accord de son mari",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais seulement une association",
+          "correct": false
+        },
+        {
+          "text": "Non, elle ne peut être que salariée",
+          "correct": false
+        }
+      ],
+      "explanation": "Les femmes et les hommes ont les mêmes droits dans le travail."
+    },
+    {
+      "id": "q383",
+      "theme": "Vivre dans la société française",
+      "question": "À partir de quel âge un mineur peut-il travailler ?",
+      "options": [
+        {
+          "text": "16 ans en règle générale",
+          "correct": true
+        },
+        {
+          "text": "12 ans",
+          "correct": false
+        },
+        {
+          "text": "14 ans",
+          "correct": false
+        },
+        {
+          "text": "18 ans",
+          "correct": false
+        }
+      ],
+      "explanation": "Des exceptions encadrées existent : apprentissage (à partir de 15 ans) et travaux légers pendant les vacances scolaires (à partir de 14 ans)."
+    },
+    {
+      "id": "q384",
+      "theme": "Vivre dans la société française",
+      "question": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+      "options": [
+        {
+          "text": "La caisse primaire d'assurance maladie",
+          "correct": true
+        },
+        {
+          "text": "La mairie",
+          "correct": false
+        },
+        {
+          "text": "La préfecture",
+          "correct": false
+        },
+        {
+          "text": "La CAF",
+          "correct": false
+        }
+      ],
+      "explanation": "La CPAM rembourse les frais de santé."
+    },
+    {
+      "id": "q385",
+      "theme": "Vivre dans la société française",
+      "question": "Qu'est-ce qu'un numéro d'urgence ?",
+      "options": [
+        {
+          "text": "Un numéro gratuit à appeler en cas d'urgence ou de danger",
+          "correct": true
+        },
+        {
+          "text": "Un numéro de téléphone de la mairie",
+          "correct": false
+        },
+        {
+          "text": "Un numéro de carte bancaire",
+          "correct": false
+        },
+        {
+          "text": "Un numéro de sécurité sociale",
+          "correct": false
+        }
+      ],
+      "explanation": "Les numéros d'urgence permettent d'obtenir rapidement des secours."
+    },
+    {
+      "id": "q386",
+      "theme": "Vivre dans la société française",
+      "question": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+      "options": [
+        {
+          "text": "Des structures gratuites accueillent les personnes sans couverture maladie",
+          "correct": true
+        },
+        {
+          "text": "Seuls les Français sont soignés",
+          "correct": false
+        },
+        {
+          "text": "Il faut payer avant d'entrer aux urgences",
+          "correct": false
+        },
+        {
+          "text": "Les soins sont refusés sans titre de séjour valide",
+          "correct": false
+        }
+      ],
+      "explanation": "Les PASS des hôpitaux publics sont ouvertes à tous."
+    },
+    {
+      "id": "q387",
+      "theme": "Vivre dans la société française",
+      "question": "En cas de problème de santé non urgent, à qui faut-il s'adresser en premier ?",
+      "options": [
+        {
+          "text": "Le médecin traitant",
+          "correct": true
+        },
+        {
+          "text": "Le SAMU",
+          "correct": false
+        },
+        {
+          "text": "Les urgences",
+          "correct": false
+        },
+        {
+          "text": "La gendarmerie",
+          "correct": false
+        }
+      ],
+      "explanation": "On consulte d'abord son médecin traitant dans le parcours de soins coordonnés."
+    },
+    {
+      "id": "q388",
+      "theme": "Vivre dans la société française",
+      "question": "Quel est le rôle du médecin traitant ?",
+      "options": [
+        {
+          "text": "Suivre le patient et l'orienter vers un spécialiste",
+          "correct": true
+        },
+        {
+          "text": "Délivrer les titres de séjour",
+          "correct": false
+        },
+        {
+          "text": "Rembourser les frais de santé",
+          "correct": false
+        },
+        {
+          "text": "Gérer les urgences",
+          "correct": false
+        }
+      ],
+      "explanation": "Le médecin traitant coordonne les soins."
+    },
+    {
+      "id": "q389",
+      "theme": "Vivre dans la société française",
+      "question": "Dans quelles situations doit-on se rendre aux urgences de l'hôpital ?",
+      "options": [
+        {
+          "text": "En cas de danger vital ou de blessure grave",
+          "correct": true
+        },
+        {
+          "text": "Pour un petit rhume",
+          "correct": false
+        },
+        {
+          "text": "Pour renouveler une ordonnance",
+          "correct": false
+        },
+        {
+          "text": "Pour un simple conseil",
+          "correct": false
+        }
+      ],
+      "explanation": "Les urgences accueillent les urgences vitales 24 h sur 24."
+    },
+    {
+      "id": "q390",
+      "theme": "Vivre dans la société française",
+      "question": "Quel est l'objectif des vaccinations obligatoires ?",
+      "options": [
+        {
+          "text": "Protéger la santé de tous",
+          "correct": true
+        },
+        {
+          "text": "Réduire le prix des soins",
+          "correct": false
+        },
+        {
+          "text": "Obliger à fréquenter l'hôpital",
+          "correct": false
+        },
+        {
+          "text": "Contrôler la population",
+          "correct": false
+        }
+      ],
+      "explanation": "La vaccination obligatoire protège chacun et la collectivité."
+    },
+    {
+      "id": "q391",
+      "theme": "Vivre dans la société française",
+      "question": "À quoi sert la carte Vitale ?",
+      "options": [
+        {
+          "text": "À prouver ses droits à l'Assurance maladie et à se faire rembourser",
+          "correct": true
+        },
+        {
+          "text": "À payer ses impôts",
+          "correct": false
+        },
+        {
+          "text": "À prouver sa nationalité",
+          "correct": false
+        },
+        {
+          "text": "À conduire un véhicule",
+          "correct": false
+        }
+      ],
+      "explanation": "La carte Vitale est personnelle. Ce n'est pas une carte de paiement, mais elle permet la télétransmission des soins et le tiers payant."
+    },
+    {
+      "id": "q392",
+      "theme": "Vivre dans la société française",
+      "question": "À quoi sert une mutuelle santé ?",
+      "options": [
+        {
+          "text": "À compléter le remboursement de l'Assurance maladie",
+          "correct": true
+        },
+        {
+          "text": "À remplacer la carte Vitale",
+          "correct": false
+        },
+        {
+          "text": "À payer les impôts",
+          "correct": false
+        },
+        {
+          "text": "À trouver un médecin",
+          "correct": false
+        }
+      ],
+      "explanation": "La mutuelle prend en charge une partie des frais non remboursés."
+    },
+    {
+      "id": "q393",
+      "theme": "Vivre dans la société française",
+      "question": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+      "options": [
+        {
+          "text": "16 ans",
+          "correct": true
+        },
+        {
+          "text": "14 ans",
+          "correct": false
+        },
+        {
+          "text": "18 ans",
+          "correct": false
+        },
+        {
+          "text": "21 ans",
+          "correct": false
+        }
+      ],
+      "explanation": "L'instruction est obligatoire de 3 à 16 ans."
+    },
+    {
+      "id": "q394",
+      "theme": "Vivre dans la société française",
+      "question": "L'autorité parentale prévoit l'obligation :",
+      "options": [
+        {
+          "text": "D'éduquer, protéger et entretenir son enfant",
+          "correct": true
+        },
+        {
+          "text": "De le punir physiquement",
+          "correct": false
+        },
+        {
+          "text": "De choisir son conjoint",
+          "correct": false
+        },
+        {
+          "text": "De décider de son métier",
+          "correct": false
+        }
+      ],
+      "explanation": "Les parents ont des droits et devoirs envers leur enfant de moins de 18 ans."
+    },
+    {
+      "id": "q395",
+      "theme": "Vivre dans la société française",
+      "question": "Pour qui l'école est-elle obligatoire ?",
+      "options": [
+        {
+          "text": "Tous les enfants de 3 à 16 ans, français ou étrangers",
+          "correct": true
+        },
+        {
+          "text": "Seulement les Français",
+          "correct": false
+        },
+        {
+          "text": "Seulement les garçons",
+          "correct": false
+        },
+        {
+          "text": "Seulement les enfants francophones",
+          "correct": false
+        }
+      ],
+      "explanation": "L'obligation concerne tous les enfants qui habitent en France."
+    },
+    {
+      "id": "q396",
+      "theme": "Vivre dans la société française",
+      "question": "Quel diplôme obtient-on à la fin du lycée ?",
+      "options": [
+        {
+          "text": "Le baccalauréat",
+          "correct": true
+        },
+        {
+          "text": "Le brevet",
+          "correct": false
+        },
+        {
+          "text": "Le CAP",
+          "correct": false
+        },
+        {
+          "text": "Le DUT",
+          "correct": false
+        }
+      ],
+      "explanation": "Le baccalauréat conclut le lycée."
+    },
+    {
+      "id": "q397",
+      "theme": "Vivre dans la société française",
+      "question": "Dans quels établissements scolaires vont les élèves après l'école élémentaire ?",
+      "options": [
+        {
+          "text": "Les collèges",
+          "correct": true
+        },
+        {
+          "text": "Les écoles maternelles",
+          "correct": false
+        },
+        {
+          "text": "Les universités",
+          "correct": false
+        },
+        {
+          "text": "Les crèches",
+          "correct": false
+        }
+      ],
+      "explanation": "Après l'école élémentaire, les élèves entrent au collège."
+    },
+    {
+      "id": "q398",
+      "theme": "Vivre dans la société française",
+      "question": "Un enfant inscrit à l'école :",
+      "options": [
+        {
+          "text": "Doit assister aux cours régulièrement",
+          "correct": true
+        },
+        {
+          "text": "Peut s'absenter quand il veut",
+          "correct": false
+        },
+        {
+          "text": "Peut choisir ses cours",
+          "correct": false
+        },
+        {
+          "text": "Peut rester à la maison sans autorisation",
+          "correct": false
+        }
+      ],
+      "explanation": "L'instruction est obligatoire ; seuls des motifs légitimes justifient une absence."
+    },
+    {
+      "id": "q399",
+      "theme": "Vivre dans la société française",
+      "question": "Les enfants qui ne parlent pas français :",
+      "options": [
+        {
+          "text": "Sont accueillis et suivent des cours adaptés",
+          "correct": true
+        },
+        {
+          "text": "Sont refusés à l'école",
+          "correct": false
+        },
+        {
+          "text": "Sont placés dans une école privée",
+          "correct": false
+        },
+        {
+          "text": "Doivent apprendre seuls",
+          "correct": false
+        }
+      ],
+      "explanation": "Des dispositifs (UPE2A) aident les enfants non francophones."
+    }
+  ]
+}
